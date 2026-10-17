@@ -1,0 +1,32 @@
+2026-10-17 07:28:32.082 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:28:32.104 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:28:32.105 [info] [Debug - 7:28:32 AM] no definitions found for name "module utils" of type 'module' (4:7)
+2026-10-17 07:28:32.113 [info] [Debug - 7:28:32 AM] no definitions found for name "module utils" of type 'module' (4:7)
+2026-10-17 07:28:32.365 [info] [Debug - 7:28:32 AM] no definitions found for name "st.session_state.messages = []" of type 'statement' (22:21)
+2026-10-17 07:28:32.366 [info] [Debug - 7:28:32 AM] no definitions found for name "messages" of type 'statement' (25:32)
+2026-10-17 07:28:32.394 [info] [Debug - 7:28:32 AM] no definitions found for name "st.session_state.messages = []" of type 'statement' (22:21)
+2026-10-17 07:28:32.395 [info] [Debug - 7:28:32 AM] no definitions found for name "messages" of type 'statement' (25:32)
+2026-10-17 07:28:32.399 [info] [Debug - 7:28:32 AM] no definitions found for name "messages" of type 'statement' (41:34)
+2026-10-17 07:28:33.058 [info] [Debug - 7:28:33 AM] no definitions found for name "choices" of type 'statement' (53:17)
+2026-10-17 07:28:33.058 [info] [Debug - 7:28:33 AM] no definitions found for name "choices" of type 'statement' (53:39)
+2026-10-17 07:28:33.089 [info] [Debug - 7:28:33 AM] no definitions found for name "choices" of type 'statement' (54:26)
+2026-10-17 07:28:33.110 [info] [Debug - 7:28:33 AM] no definitions found for name "delta" of type 'statement' (54:37)
+2026-10-17 07:28:33.117 [info] [Debug - 7:28:33 AM] no definitions found for name "content" of type 'statement' (55:31)
+2026-10-17 07:28:33.117 [info] [Debug - 7:28:33 AM] no definitions found for name "content" of type 'statement' (56:28)
+2026-10-17 07:28:33.134 [info] [Debug - 7:28:33 AM] no definitions found for name "messages" of type 'statement' (62:21)
+2026-10-17 07:28:33.520 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "10"
+
+2026-10-17 07:28:33.571 [info] [Debug - 7:28:33 AM] no definitions found for name "append" of type 'statement' (62:30)
+2026-10-17 07:28:33.574 [info] [Debug - 7:28:33 AM] no definitions found for name "messages" of type 'statement' (72:21)
+2026-10-17 07:28:33.602 [info] [Debug - 7:28:33 AM] no definitions found for name "append" of type 'statement' (72:30)
+2026-10-17 07:29:00.722 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:29:00.741 [info] [Debug - 7:29:00 AM] no definitions found for name "st.session_state.messages = []" of type 'statement' (22:21)
+2026-10-17 07:29:00.742 [info] [Debug - 7:29:00 AM] no definitions found for name "messages" of type 'statement' (25:32)
+2026-10-17 07:29:00.746 [info] [Debug - 7:29:00 AM] no definitions found for name "messages" of type 'statement' (41:34)
+2026-10-17 07:29:01.388 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "26": ValueError: not enough values to unpack (expected 1, got 0)
+NoneType: None
+
+2026-10-17 07:29:01.389 [info] [Error - 7:29:01 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 07:29:01.396 [info]   Message: ValueError: not enough values to unpack (expected 1, got 0)
+  Code: -32603 
+[object Object]

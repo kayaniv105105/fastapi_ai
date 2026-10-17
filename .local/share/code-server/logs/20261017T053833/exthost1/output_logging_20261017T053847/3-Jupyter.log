@@ -1,0 +1,181 @@
+code-server (1.103.2, vocproxy-1-36.us-west-2.vocareum.com, server-distro)
+Jupyter Extension Version: 2025.7.0.
+Python Extension Version: 2025.12.0.
+Python Environment Extension not installed.
+Pylance Extension not installed.
+Platform: linux (x64).
+Home = /voc/work
+Temp Storage folder ~/.local/share/code-server/User/globalStorage/ms-toolsai.jupyter/version-2025.7.0
+Workspace folder /voc/work
+05:41:42.059 [info] Telemetry level is off
+05:41:42.059 [info] Experiments are disabled, only manually opted experiments are active.
+06:00:33.298 [info] Starting Kernel (Python Path: /bin/python, Unknown, 3.10.14) for '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb' (disableUI=false)
+06:00:33.614 [warn] Failed to get activated env vars for /bin/python in 595ms
+06:00:33.620 [info] Process Execution: /bin/python -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+06:00:33.642 [info] Process Execution: /bin/python -m pip list
+06:00:33.893 [warn] Failed to get activated env vars for /bin/python in 584ms
+06:00:33.897 [info] Process Execution: /bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+06:00:33.901 [info] Process Execution: /bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v3c68aa4e55df22d7a8e78066c8f85dd5ee42cc205.json
+    > cwd: ~/W3_package/demo
+06:00:34.896 [info] Kernel successfully started
+06:00:35.442 [warn] Failed to get activated env vars for /bin/python in 543ms
+06:00:35.445 [info] Process Execution: /bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/pythonFiles/printJupyterDataDir.py
+06:00:36.044 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+06:00:42.496 [warn] Cell completed with errors [vu [Error]: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /generate/get?query=Give+me+a+fun+fact+about+black+holes (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fdaedd769b0>: Failed to establish a new connection: [Errno 111] Connection refused'))
+	at n.execute (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:302:4958)] {
+  ename: 'ConnectionError',
+  evalue: "HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /generate/get?query=Give+me+a+fun+fact+about+black+holes (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fdaedd769b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mConnectionRefusedError\x1B[0m                    Traceback (most recent call last)',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connection.py:169\x1B[0m, in \x1B[0;36mHTTPConnection._new_conn\x1B[0;34m(self)\x1B[0m\n' +
+      '\x1B[1;32m    168\x1B[0m \x1B[38;5;28;01mtry\x1B[39;00m:\n' +
+      '\x1B[0;32m--> 169\x1B[0m     conn \x1B[38;5;241m=\x1B[39m \x1B[43mconnection\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mcreate_connection\x1B[49m\x1B[43m(\x1B[49m\n' +
+      '\x1B[1;32m    170\x1B[0m \x1B[43m        \x1B[49m\x1B[43m(\x1B[49m\x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43m_dns_host\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mport\x1B[49m\x1B[43m)\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mtimeout\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[43mextra_kw\x1B[49m\n' +
+      '\x1B[1;32m    171\x1B[0m \x1B[43m    \x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    173\x1B[0m \x1B[38;5;28;01mexcept\x1B[39;00m SocketTimeout:\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/util/connection.py:96\x1B[0m, in \x1B[0;36mcreate_connection\x1B[0;34m(address, timeout, source_address, socket_options)\x1B[0m\n' +
+      '\x1B[1;32m     95\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m err \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[0;32m---> 96\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m err\n' +
+      '\x1B[1;32m     98\x1B[0m \x1B[38;5;28;01mraise\x1B[39;00m socket\x1B[38;5;241m.\x1B[39merror(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mgetaddrinfo returns an empty list\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/util/connection.py:86\x1B[0m, in \x1B[0;36mcreate_connection\x1B[0;34m(address, timeout, source_address, socket_options)\x1B[0m\n' +
+      '\x1B[1;32m     85\x1B[0m     sock\x1B[38;5;241m.\x1B[39mbind(source_address)\n' +
+      '\x1B[0;32m---> 86\x1B[0m \x1B[43msock\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mconnect\x1B[49m\x1B[43m(\x1B[49m\x1B[43msa\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m     87\x1B[0m \x1B[38;5;28;01mreturn\x1B[39;00m sock\n',
+    '\x1B[0;31mConnectionRefusedError\x1B[0m: [Errno 111] Connection refused',
+    '\nDuring handling of the above exception, another exception occurred:\n',
+    '\x1B[0;31mNewConnectionError\x1B[0m                        Traceback (most recent call last)',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connectionpool.py:699\x1B[0m, in \x1B[0;36mHTTPConnectionPool.urlopen\x1B[0;34m(self, method, url, body, headers, retries, redirect, assert_same_host, timeout, pool_timeout, release_conn, chunked, body_pos, **response_kw)\x1B[0m\n' +
+      '\x1B[1;32m    698\x1B[0m \x1B[38;5;66;03m# Make the request on the httplib connection object.\x1B[39;00m\n' +
+      '\x1B[0;32m--> 699\x1B[0m httplib_response \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43m_make_request\x1B[49m\x1B[43m(\x1B[49m\n' +
+      '\x1B[1;32m    700\x1B[0m \x1B[43m    \x1B[49m\x1B[43mconn\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    701\x1B[0m \x1B[43m    \x1B[49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    702\x1B[0m \x1B[43m    \x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    703\x1B[0m \x1B[43m    \x1B[49m\x1B[43mtimeout\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mtimeout_obj\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    704\x1B[0m \x1B[43m    \x1B[49m\x1B[43mbody\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mbody\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    705\x1B[0m \x1B[43m    \x1B[49m\x1B[43mheaders\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mheaders\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    706\x1B[0m \x1B[43m    \x1B[49m\x1B[43mchunked\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mchunked\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    707\x1B[0m \x1B[43m\x1B[49m\x1B[43m)\x1B[49m\n' +
+      "\x1B[1;32m    709\x1B[0m \x1B[38;5;66;03m# If we're going to release the connection in ``finally:``, then\x1B[39;00m\n" +
+      "\x1B[1;32m    710\x1B[0m \x1B[38;5;66;03m# the response doesn't need to know about the connection. Otherwise\x1B[39;00m\n" +
+      "\x1B[1;32m    711\x1B[0m \x1B[38;5;66;03m# it will also try to release it and we'll have a double-release\x1B[39;00m\n" +
+      '\x1B[1;32m    712\x1B[0m \x1B[38;5;66;03m# mess.\x1B[39;00m\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connectionpool.py:394\x1B[0m, in \x1B[0;36mHTTPConnectionPool._make_request\x1B[0;34m(self, conn, method, url, timeout, chunked, **httplib_request_kw)\x1B[0m\n' +
+      '\x1B[1;32m    393\x1B[0m     \x1B[38;5;28;01melse\x1B[39;00m:\n' +
+      '\x1B[0;32m--> 394\x1B[0m         \x1B[43mconn\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mrequest\x1B[49m\x1B[43m(\x1B[49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[43mhttplib_request_kw\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    396\x1B[0m \x1B[38;5;66;03m# We are swallowing BrokenPipeError (errno.EPIPE) since the server is\x1B[39;00m\n' +
+      '\x1B[1;32m    397\x1B[0m \x1B[38;5;66;03m# legitimately able to close the connection after sending a valid response.\x1B[39;00m\n' +
+      '\x1B[1;32m    398\x1B[0m \x1B[38;5;66;03m# With this behaviour, the received response is still readable.\x1B[39;00m\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connection.py:234\x1B[0m, in \x1B[0;36mHTTPConnection.request\x1B[0;34m(self, method, url, body, headers)\x1B[0m\n' +
+      '\x1B[1;32m    233\x1B[0m     headers[\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mUser-Agent\x1B[39m\x1B[38;5;124m"\x1B[39m] \x1B[38;5;241m=\x1B[39m _get_default_user_agent()\n' +
+      '\x1B[0;32m--> 234\x1B[0m \x1B[38;5;28;43msuper\x1B[39;49m\x1B[43m(\x1B[49m\x1B[43mHTTPConnection\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;28;43mself\x1B[39;49m\x1B[43m)\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mrequest\x1B[49m\x1B[43m(\x1B[49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mbody\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mbody\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mheaders\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mheaders\x1B[49m\x1B[43m)\x1B[49m\n',
+    'File \x1B[0;32m/usr/lib/python3.10/http/client.py:1283\x1B[0m, in \x1B[0;36mHTTPConnection.request\x1B[0;34m(self, method, url, body, headers, encode_chunked)\x1B[0m\n' +
+      '\x1B[1;32m   1282\x1B[0m \x1B[38;5;250m\x1B[39m\x1B[38;5;124;03m"""Send a complete request to the server."""\x1B[39;00m\n' +
+      '\x1B[0;32m-> 1283\x1B[0m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43m_send_request\x1B[49m\x1B[43m(\x1B[49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mbody\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mheaders\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mencode_chunked\x1B[49m\x1B[43m)\x1B[49m\n',
+    'File \x1B[0;32m/usr/lib/python3.10/http/client.py:1329\x1B[0m, in \x1B[0;36mHTTPConnection._send_request\x1B[0;34m(self, method, url, body, headers, encode_chunked)\x1B[0m\n' +
+      "\x1B[1;32m   1328\x1B[0m     body \x1B[38;5;241m=\x1B[39m _encode(body, \x1B[38;5;124m'\x1B[39m\x1B[38;5;124mbody\x1B[39m\x1B[38;5;124m'\x1B[39m)\n" +
+      '\x1B[0;32m-> 1329\x1B[0m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mendheaders\x1B[49m\x1B[43m(\x1B[49m\x1B[43mbody\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mencode_chunked\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mencode_chunked\x1B[49m\x1B[43m)\x1B[49m\n',
+    'File \x1B[0;32m/usr/lib/python3.10/http/client.py:1278\x1B[0m, in \x1B[0;36mHTTPConnection.endheaders\x1B[0;34m(self, message_body, encode_chunked)\x1B[0m\n' +
+      '\x1B[1;32m   1277\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m CannotSendHeader()\n' +
+      '\x1B[0;32m-> 1278\x1B[0m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43m_send_output\x1B[49m\x1B[43m(\x1B[49m\x1B[43mmessage_body\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mencode_chunked\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mencode_chunked\x1B[49m\x1B[43m)\x1B[49m\n',
+    'File \x1B[0;32m/usr/lib/python3.10/http/client.py:1038\x1B[0m, in \x1B[0;36mHTTPConnection._send_output\x1B[0;34m(self, message_body, encode_chunked)\x1B[0m\n' +
+      '\x1B[1;32m   1037\x1B[0m \x1B[38;5;28;01mdel\x1B[39;00m \x1B[38;5;28mself\x1B[39m\x1B[38;5;241m.\x1B[39m_buffer[:]\n' +
+      '\x1B[0;32m-> 1038\x1B[0m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43msend\x1B[49m\x1B[43m(\x1B[49m\x1B[43mmsg\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m   1040\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m message_body \x1B[38;5;129;01mis\x1B[39;00m \x1B[38;5;129;01mnot\x1B[39;00m \x1B[38;5;28;01mNone\x1B[39;00m:\n' +
+      '\x1B[1;32m   1041\x1B[0m \n' +
+      '\x1B[1;32m   1042\x1B[0m     \x1B[38;5;66;03m# create a consistent interface to message_body\x1B[39;00m\n',
+    'File \x1B[0;32m/usr/lib/python3.10/http/client.py:976\x1B[0m, in \x1B[0;36mHTTPConnection.send\x1B[0;34m(self, data)\x1B[0m\n' +
+      '\x1B[1;32m    975\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28mself\x1B[39m\x1B[38;5;241m.\x1B[39mauto_open:\n' +
+      '\x1B[0;32m--> 976\x1B[0m     \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mconnect\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    977\x1B[0m \x1B[38;5;28;01melse\x1B[39;00m:\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connection.py:200\x1B[0m, in \x1B[0;36mHTTPConnection.connect\x1B[0;34m(self)\x1B[0m\n' +
+      '\x1B[1;32m    199\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m \x1B[38;5;21mconnect\x1B[39m(\x1B[38;5;28mself\x1B[39m):\n' +
+      '\x1B[0;32m--> 200\x1B[0m     conn \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43m_new_conn\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    201\x1B[0m     \x1B[38;5;28mself\x1B[39m\x1B[38;5;241m.\x1B[39m_prepare_conn(conn)\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connection.py:181\x1B[0m, in \x1B[0;36mHTTPConnection._new_conn\x1B[0;34m(self)\x1B[0m\n' +
+      '\x1B[1;32m    180\x1B[0m \x1B[38;5;28;01mexcept\x1B[39;00m SocketError \x1B[38;5;28;01mas\x1B[39;00m e:\n' +
+      '\x1B[0;32m--> 181\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m NewConnectionError(\n' +
+      '\x1B[1;32m    182\x1B[0m         \x1B[38;5;28mself\x1B[39m, \x1B[38;5;124m"\x1B[39m\x1B[38;5;124mFailed to establish a new connection: \x1B[39m\x1B[38;5;132;01m%s\x1B[39;00m\x1B[38;5;124m"\x1B[39m \x1B[38;5;241m%\x1B[39m e\n' +
+      '\x1B[1;32m    183\x1B[0m     )\n' +
+      '\x1B[1;32m    185\x1B[0m \x1B[38;5;28;01mreturn\x1B[39;00m conn\n',
+    '\x1B[0;31mNewConnectionError\x1B[0m: <urllib3.connection.HTTPConnection object at 0x7fdaedd769b0>: Failed to establish a new connection: [Errno 111] Connection refused',
+    '\nDuring handling of the above exception, another exception occurred:\n',
+    '\x1B[0;31mMaxRetryError\x1B[0m                             Traceback (most recent call last)',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/requests/adapters.py:644\x1B[0m, in \x1B[0;36mHTTPAdapter.send\x1B[0;34m(self, request, stream, timeout, verify, cert, proxies)\x1B[0m\n' +
+      '\x1B[1;32m    643\x1B[0m \x1B[38;5;28;01mtry\x1B[39;00m:\n' +
+      '\x1B[0;32m--> 644\x1B[0m     resp \x1B[38;5;241m=\x1B[39m \x1B[43mconn\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43murlopen\x1B[49m\x1B[43m(\x1B[49m\n' +
+      '\x1B[1;32m    645\x1B[0m \x1B[43m        \x1B[49m\x1B[43mmethod\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mrequest\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    646\x1B[0m \x1B[43m        \x1B[49m\x1B[43murl\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    647\x1B[0m \x1B[43m        \x1B[49m\x1B[43mbody\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mrequest\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mbody\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    648\x1B[0m \x1B[43m        \x1B[49m\x1B[43mheaders\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mrequest\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mheaders\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    649\x1B[0m \x1B[43m        \x1B[49m\x1B[43mredirect\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[38;5;28;43;01mFalse\x1B[39;49;00m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    650\x1B[0m \x1B[43m        \x1B[49m\x1B[43massert_same_host\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[38;5;28;43;01mFalse\x1B[39;49;00m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    651\x1B[0m \x1B[43m        \x1B[49m\x1B[43mpreload_content\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[38;5;28;43;01mFalse\x1B[39;49;00m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    652\x1B[0m \x1B[43m        \x1B[49m\x1B[43mdecode_content\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[38;5;28;43;01mFalse\x1B[39;49;00m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    653\x1B[0m \x1B[43m        \x1B[49m\x1B[43mretries\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mmax_retries\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    654\x1B[0m \x1B[43m        \x1B[49m\x1B[43mtimeout\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mtimeout\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    655\x1B[0m \x1B[43m        \x1B[49m\x1B[43mchunked\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mchunked\x1B[49m\x1B[43m,\x1B[49m\n' +
+      '\x1B[1;32m    656\x1B[0m \x1B[43m    \x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    658\x1B[0m \x1B[38;5;28;01mexcept\x1B[39;00m (ProtocolError, \x1B[38;5;167;01mOSError\x1B[39;00m) \x1B[38;5;28;01mas\x1B[39;00m err:\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/connectionpool.py:755\x1B[0m, in \x1B[0;36mHTTPConnectionPool.urlopen\x1B[0;34m(self, method, url, body, headers, retries, redirect, assert_same_host, timeout, pool_timeout, release_conn, chunked, body_pos, **response_kw)\x1B[0m\n' +
+      '\x1B[1;32m    753\x1B[0m     e \x1B[38;5;241m=\x1B[39m ProtocolError(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mConnection aborted.\x1B[39m\x1B[38;5;124m"\x1B[39m, e)\n' +
+      '\x1B[0;32m--> 755\x1B[0m retries \x1B[38;5;241m=\x1B[39m \x1B[43mretries\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mincrement\x1B[49m\x1B[43m(\x1B[49m\n' +
+      '\x1B[1;32m    756\x1B[0m \x1B[43m    \x1B[49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43merror\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43me\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43m_pool\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[38;5;28;43mself\x1B[39;49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43m_stacktrace\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43msys\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mexc_info\x1B[49m\x1B[43m(\x1B[49m\x1B[43m)\x1B[49m\x1B[43m[\x1B[49m\x1B[38;5;241;43m2\x1B[39;49m\x1B[43m]\x1B[49m\n' +
+      '\x1B[1;32m    757\x1B[0m \x1B[43m\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    758\x1B[0m retries\x1B[38;5;241m.\x1B[39msleep()\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/urllib3/util/retry.py:574\x1B[0m, in \x1B[0;36mRetry.increment\x1B[0;34m(self, method, url, response, error, _pool, _stacktrace)\x1B[0m\n' +
+      '\x1B[1;32m    573\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m new_retry\x1B[38;5;241m.\x1B[39mis_exhausted():\n' +
+      '\x1B[0;32m--> 574\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m MaxRetryError(_pool, url, error \x1B[38;5;129;01mor\x1B[39;00m ResponseError(cause))\n' +
+      `\x1B[1;32m    576\x1B[0m log\x1B[38;5;241m.\x1B[39mdebug(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mIncremented Retry for (url=\x1B[39m\x1B[38;5;124m'\x1B[39m\x1B[38;5;132;01m%s\x1B[39;00m\x1B[38;5;124m'\x1B[39m\x1B[38;5;124m): \x1B[39m\x1B[38;5;132;01m%r\x1B[39;00m\x1B[38;5;124m"\x1B[39m, url, new_retry)\n`,
+    "\x1B[0;31mMaxRetryError\x1B[0m: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /generate/get?query=Give+me+a+fun+fact+about+black+holes (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fdaedd769b0>: Failed to establish a new connection: [Errno 111] Connection refused'))",
+    '\nDuring handling of the above exception, another exception occurred:\n',
+    '\x1B[0;31mConnectionError\x1B[0m                           Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[8], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[43mtest_get_standard\x1B[49m\x1B[43m(\x1B[49m\x1B[38;5;124;43m"\x1B[39;49m\x1B[38;5;124;43mGive me a fun fact about black holes\x1B[39;49m\x1B[38;5;124;43m"\x1B[39;49m\x1B[43m)\x1B[49m\n',
+    'Cell \x1B[0;32mIn[4], line 16\x1B[0m, in \x1B[0;36mtest_get_standard\x1B[0;34m(query)\x1B[0m\n' +
+      '\x1B[1;32m     13\x1B[0m params \x1B[38;5;241m=\x1B[39m {\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mquery\x1B[39m\x1B[38;5;124m"\x1B[39m: query}\n' +
+      '\x1B[1;32m     15\x1B[0m \x1B[38;5;66;03m# Send the HTTP GET request to the FastAPI server with query parameters\x1B[39;00m\n' +
+      '\x1B[0;32m---> 16\x1B[0m response \x1B[38;5;241m=\x1B[39m \x1B[43mrequests\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mget\x1B[49m\x1B[43m(\x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mparams\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mparams\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m     18\x1B[0m \x1B[38;5;66;03m# Check if the request was successful (HTTP status code 200 OK)\x1B[39;00m\n' +
+      '\x1B[1;32m     19\x1B[0m \x1B[38;5;28;01mif\x1B[39;00m response\x1B[38;5;241m.\x1B[39mstatus_code \x1B[38;5;241m==\x1B[39m \x1B[38;5;241m200\x1B[39m:\n' +
+      '\x1B[1;32m     20\x1B[0m     \x1B[38;5;66;03m# Parse the JSON response body into a Python dictionary\x1B[39;00m\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/requests/api.py:73\x1B[0m, in \x1B[0;36mget\x1B[0;34m(url, params, **kwargs)\x1B[0m\n' +
+      '\x1B[1;32m     62\x1B[0m \x1B[38;5;28;01mdef\x1B[39;00m \x1B[38;5;21mget\x1B[39m(url, params\x1B[38;5;241m=\x1B[39m\x1B[38;5;28;01mNone\x1B[39;00m, \x1B[38;5;241m*\x1B[39m\x1B[38;5;241m*\x1B[39mkwargs):\n' +
+      '\x1B[1;32m     63\x1B[0m \x1B[38;5;250m    \x1B[39m\x1B[38;5;124mr\x1B[39m\x1B[38;5;124;03m"""Sends a GET request.\x1B[39;00m\n' +
+      '\x1B[1;32m     64\x1B[0m \n' +
+      '\x1B[1;32m     65\x1B[0m \x1B[38;5;124;03m    :param url: URL for the new :class:`Request` object.\x1B[39;00m\n' +
+      '\x1B[0;32m   (...)\x1B[0m\n' +
+      '\x1B[1;32m     70\x1B[0m \x1B[38;5;124;03m    :rtype: requests.Response\x1B[39;00m\n' +
+      '\x1B[1;32m     71\x1B[0m \x1B[38;5;124;03m    """\x1B[39;00m\n' +
+      '\x1B[0;32m---> 73\x1B[0m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[43mrequest\x1B[49m\x1B[43m(\x1B[49m\x1B[38;5;124;43m"\x1B[39;49m\x1B[38;5;124;43mget\x1B[39;49m\x1B[38;5;124;43m"\x1B[39;49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43mparams\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mparams\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[43mkwargs\x1B[49m\x1B[43m)\x1B[49m\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/requests/api.py:59\x1B[0m, in \x1B[0;36mrequest\x1B[0;34m(method, url, **kwargs)\x1B[0m\n' +
+      "\x1B[1;32m     55\x1B[0m \x1B[38;5;66;03m# By using the 'with' statement we are sure the session is closed, thus we\x1B[39;00m\n" +
+      '\x1B[1;32m     56\x1B[0m \x1B[38;5;66;03m# avoid leaving sockets open which can trigger a ResourceWarning in some\x1B[39;00m\n' +
+      '\x1B[1;32m     57\x1B[0m \x1B[38;5;66;03m# cases, and look like a memory leak in others.\x1B[39;00m\n' +
+      '\x1B[1;32m     58\x1B[0m \x1B[38;5;28;01mwith\x1B[39;00m sessions\x1B[38;5;241m.\x1B[39mSession() \x1B[38;5;28;01mas\x1B[39;00m session:\n' +
+      '\x1B[0;32m---> 59\x1B[0m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[43msession\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43mrequest\x1B[49m\x1B[43m(\x1B[49m\x1B[43mmethod\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43mmethod\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[43murl\x1B[49m\x1B[38;5;241;43m=\x1B[39;49m\x1B[43murl\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[43mkwargs\x1B[49m\x1B[43m)\x1B[49m\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/requests/sessions.py:589\x1B[0m, in \x1B[0;36mSession.request\x1B[0;34m(self, method, url, params, data, headers, cookies, files, auth, timeout, allow_redirects, proxies, hooks, stream, verify, cert, json)\x1B[0m\n' +
+      '\x1B[1;32m    584\x1B[0m send_kwargs \x1B[38;5;241m=\x1B[39m {\n' +
+      '\x1B[1;32m    585\x1B[0m     \x1B[38;5;124m"\x1B[39m\x1B[38;5;124mtimeout\x1B[39m\x1B[38;5;124m"\x1B[39m: timeout,\n' +
+      '\x1B[1;32m    586\x1B[0m     \x1B[38;5;124m"\x1B[39m\x1B[38;5;124mallow_redirects\x1B[39m\x1B[38;5;124m"\x1B[39m: allow_redirects,\n' +
+      '\x1B[1;32m    587\x1B[0m }\n' +
+      '\x1B[1;32m    588\x1B[0m send_kwargs\x1B[38;5;241m.\x1B[39mupdate(settings)\n' +
+      '\x1B[0;32m--> 589\x1B[0m resp \x1B[38;5;241m=\x1B[39m \x1B[38;5;28;43mself\x1B[39;49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43msend\x1B[49m\x1B[43m(\x1B[49m\x1B[43mprep\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[43msend_kwargs\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    591\x1B[0m \x1B[38;5;28;01mreturn\x1B[39;00m resp\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/requests/sessions.py:703\x1B[0m, in \x1B[0;36mSession.send\x1B[0;34m(self, request, **kwargs)\x1B[0m\n' +
+      '\x1B[1;32m    700\x1B[0m start \x1B[38;5;241m=\x1B[39m preferred_clock()\n' +
+      '\x1B[1;32m    702\x1B[0m \x1B[38;5;66;03m# Send the request\x1B[39;00m\n' +
+      '\x1B[0;32m--> 703\x1B[0m r \x1B[38;5;241m=\x1B[39m \x1B[43madapter\x1B[49m\x1B[38;5;241;43m.\x1B[39;49m\x1B[43msend\x1B[49m\x1B[43m(\x1B[49m\x1B[43mrequest\x1B[49m\x1B[43m,\x1B[49m\x1B[43m \x1B[49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[38;5;241;43m*\x1B[39;49m\x1B[43mkwargs\x1B[49m\x1B[43m)\x1B[49m\n' +
+      '\x1B[1;32m    705\x1B[0m \x1B[38;5;66;03m# Total elapsed time of the request (approximately)\x1B[39;00m\n' +
+      '\x1B[1;32m    706\x1B[0m elapsed \x1B[38;5;241m=\x1B[39m preferred_clock() \x1B[38;5;241m-\x1B[39m start\n',
+    'File \x1B[0;32m/usr/local/lib/python3.10/dist-packages/requests/adapters.py:677\x1B[0m, in \x1B[0;36mHTTPAdapter.send\x1B[0;34m(self, request, stream, timeout, verify, cert, proxies)\x1B[0m\n' +
+      '\x1B[1;32m    673\x1B[0m     \x1B[38;5;28;01mif\x1B[39;00m \x1B[38;5;28misinstance\x1B[39m(e\x1B[38;5;241m.\x1B[39mreason, _SSLError):\n' +
+      '\x1B[1;32m    674\x1B[0m         \x1B[38;5;66;03m# This branch is for urllib3 v1.22 and later.\x1B[39;00m\n' +
+      '\x1B[1;32m    675\x1B[0m         \x1B[38;5;28;01mraise\x1B[39;00m SSLError(e, request\x1B[38;5;241m=\x1B[39mrequest)\n' +
+      '\x1B[0;32m--> 677\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mConnectionError\x1B[39;00m(e, request\x1B[38;5;241m=\x1B[39mrequest)\n' +
+      '\x1B[1;32m    679\x1B[0m \x1B[38;5;28;01mexcept\x1B[39;00m ClosedPoolError \x1B[38;5;28;01mas\x1B[39;00m e:\n' +
+      '\x1B[1;32m    680\x1B[0m     \x1B[38;5;28;01mraise\x1B[39;00m \x1B[38;5;167;01mConnectionError\x1B[39;00m(e, request\x1B[38;5;241m=\x1B[39mrequest)\n',
+    "\x1B[0;31mConnectionError\x1B[0m: HTTPConnectionPool(host='localhost', port=8000): Max retries exceeded with url: /generate/get?query=Give+me+a+fun+fact+about+black+holes (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x7fdaedd769b0>: Failed to establish a new connection: [Errno 111] Connection refused'))"
+  ]
+}
+07:27:51.423 [info] Dispose Kernel '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb' associated with '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb'

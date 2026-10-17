@@ -1,0 +1,26 @@
+2026-10-17 07:28:05.199 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:28:05.204 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:28:05.368 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "5": _pickle.UnpicklingError: invalid load key, ' '.
+NoneType: None
+
+2026-10-17 07:28:05.369 [info] [Debug - 7:28:05 AM] no definitions found for name "module utils" of type 'module' (4:7)
+2026-10-17 07:28:05.369 [info] [Debug - 7:28:05 AM] no definitions found for name "module utils" of type 'module' (4:7)
+2026-10-17 07:28:05.370 [info] [Error - 7:28:05 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:28:05.370 [info]   Message: _pickle.UnpicklingError: invalid load key, ' '.
+  Code: -32603 
+[object Object]
+2026-10-17 07:28:05.898 [info] [Debug - 7:28:05 AM] no definitions found for name "st.session_state.messages = []" of type 'statement' (22:21)
+2026-10-17 07:28:05.899 [info] [Debug - 7:28:05 AM] no definitions found for name "messages" of type 'statement' (25:32)
+2026-10-17 07:28:05.901 [info] [Debug - 7:28:05 AM] no definitions found for name "messages" of type 'statement' (41:34)
+2026-10-17 07:28:06.156 [info] WARNING:pygls.protocol.json_rpc:Cancel notification for unknown message id "7"
+
+2026-10-17 07:28:09.107 [info] [Debug - 7:28:09 AM] no definitions found for name "choices" of type 'statement' (53:17)
+2026-10-17 07:28:09.143 [info] [Debug - 7:28:09 AM] no definitions found for name "choices" of type 'statement' (53:39)
+2026-10-17 07:28:09.174 [info] [Debug - 7:28:09 AM] no definitions found for name "choices" of type 'statement' (54:26)
+2026-10-17 07:28:09.181 [info] [Debug - 7:28:09 AM] no definitions found for name "delta" of type 'statement' (54:37)
+2026-10-17 07:28:09.188 [info] [Debug - 7:28:09 AM] no definitions found for name "content" of type 'statement' (55:31)
+2026-10-17 07:28:09.189 [info] [Debug - 7:28:09 AM] no definitions found for name "content" of type 'statement' (56:28)
+2026-10-17 07:28:09.190 [info] [Debug - 7:28:09 AM] no definitions found for name "messages" of type 'statement' (62:21)
+2026-10-17 07:28:09.541 [info] [Debug - 7:28:09 AM] no definitions found for name "append" of type 'statement' (62:30)
+2026-10-17 07:28:09.543 [info] [Debug - 7:28:09 AM] no definitions found for name "messages" of type 'statement' (72:21)
+2026-10-17 07:28:09.572 [info] [Debug - 7:28:09 AM] no definitions found for name "append" of type 'statement' (72:30)

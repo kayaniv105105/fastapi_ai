@@ -1,0 +1,24 @@
+2026-10-17 07:27:59.780 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 07:27:59.782 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 07:27:59.782 [info] Expanding terminal instance, old id b1e8fc5-4 -> new id undefined
+2026-10-17 07:28:05.027 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 07:28:05.028 [info] Persistent process reconnection "2"
+2026-10-17 07:28:05.033 [warning] Persistent process "4": Process had no disconnect runners but was an orphan
+2026-10-17 07:28:05.033 [info] Persistent process reconnection "4"
+2026-10-17 07:28:05.127 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 07:28:05.127 [info] Persistent process reconnection "3"
+2026-10-17 07:28:05.337 [info] Persistent process "2": Replaying 5571 chars and 1 size events
+2026-10-17 07:28:05.338 [info] Persistent process "4": Replaying 3927 chars and 1 size events
+2026-10-17 07:28:05.412 [info] Persistent process "3": Replaying 1349 chars and 1 size events
+2026-10-17 07:28:28.865 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 07:28:28.867 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 07:28:28.867 [info] Expanding terminal instance, old id b1e8fc5-4 -> new id undefined
+2026-10-17 07:28:31.420 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 07:28:31.420 [info] Persistent process reconnection "2"
+2026-10-17 07:28:31.420 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 07:28:31.425 [warning] Persistent process "4": Process had no disconnect runners but was an orphan
+2026-10-17 07:28:31.425 [info] Persistent process reconnection "3"
+2026-10-17 07:28:31.425 [info] Persistent process reconnection "4"
+2026-10-17 07:28:31.683 [info] Persistent process "2": Replaying 5571 chars and 1 size events
+2026-10-17 07:28:31.689 [info] Persistent process "3": Replaying 1349 chars and 1 size events
+2026-10-17 07:28:31.691 [info] Persistent process "4": Replaying 5922 chars and 1 size events

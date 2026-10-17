@@ -1,0 +1,2042 @@
+2026-10-17 05:41:42.770 [info] semantic_tokens_full vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sZmlsZQ%3D%3D 
+2026-10-17 05:41:42.816 [info] semantic_tokens_full vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sZmlsZQ%3D%3D 
+2026-10-17 05:41:43.126 [info] [Debug - 5:41:43 AM] no definitions found for name "BaseModel" of type 'statement' (1:12)
+2026-10-17 05:41:43.127 [info] [Debug - 5:41:43 AM] no definitions found for name "Usage" of type 'statement' (9:23)
+2026-10-17 05:41:43.169 [info] [Debug - 5:41:43 AM] no definitions found for name "usage" of type 'statement' (13:36)
+2026-10-17 05:41:43.169 [info] [Debug - 5:41:43 AM] no definitions found for name "prompt_tokens" of type 'statement' (13:42)
+2026-10-17 05:41:43.169 [info] [Debug - 5:41:43 AM] no definitions found for name "usage" of type 'statement' (14:36)
+2026-10-17 05:41:43.174 [info] [Debug - 5:41:43 AM] no definitions found for name "completion_tokens" of type 'statement' (14:42)
+2026-10-17 05:41:43.174 [info] [Debug - 5:41:43 AM] no definitions found for name "usage" of type 'statement' (15:36)
+2026-10-17 05:41:43.174 [info] [Debug - 5:41:43 AM] no definitions found for name "total_tokens" of type 'statement' (15:42)
+2026-10-17 05:41:43.179 [info] [Debug - 5:41:43 AM] no definitions found for name "usage" of type 'statement' (16:37)
+2026-10-17 05:41:43.179 [info] [Debug - 5:41:43 AM] no definitions found for name "cost_usd" of type 'statement' (16:43)
+2026-10-17 05:41:43.179 [info] semantic_tokens_full vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W1sZmlsZQ%3D%3D 
+2026-10-17 05:41:43.180 [info] semantic_tokens_full vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sZmlsZQ%3D%3D 
+2026-10-17 05:41:43.956 [info] [Debug - 5:41:43 AM] no definitions found for name "BASE_URL" of type 'statement' (11:13)
+2026-10-17 05:41:43.962 [info] [Debug - 5:41:43 AM] no definitions found for name "query" of type 'statement' (13:23)
+2026-10-17 05:41:44.024 [info] [Debug - 5:41:44 AM] no definitions found for name "url" of type 'statement' (16:28)
+2026-10-17 05:41:44.025 [info] [Debug - 5:41:44 AM] no definitions found for name "params" of type 'statement' (16:40)
+2026-10-17 05:41:44.025 [info] [Debug - 5:41:44 AM] no definitions found for name "response" of type 'statement' (19:7)
+2026-10-17 05:41:44.025 [info] [Debug - 5:41:44 AM] no definitions found for name "status_code" of type 'statement' (19:16)
+2026-10-17 05:41:44.025 [info] [Debug - 5:41:44 AM] no definitions found for name "response" of type 'statement' (21:15)
+2026-10-17 05:41:44.026 [info] [Debug - 5:41:44 AM] no definitions found for name "json" of type 'statement' (21:24)
+2026-10-17 05:41:44.026 [info] [Debug - 5:41:44 AM] no definitions found for name "data" of type 'statement' (24:28)
+2026-10-17 05:41:44.026 [info] [Debug - 5:41:44 AM] no definitions found for name "get" of type 'statement' (24:33)
+2026-10-17 05:41:44.031 [info] [Debug - 5:41:44 AM] no definitions found for name "data" of type 'statement' (27:11)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "get" of type 'statement' (27:16)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "Usage" of type 'statement' (29:24)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "data" of type 'statement' (29:32)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "print_usage" of type 'statement' (31:12)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "usage_obj" of type 'statement' (31:24)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "response" of type 'statement' (35:23)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "status_code" of type 'statement' (35:32)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "response" of type 'statement' (35:47)
+2026-10-17 05:41:44.035 [info] [Debug - 5:41:44 AM] no definitions found for name "text" of type 'statement' (35:56)
+2026-10-17 05:41:44.036 [info] semantic_tokens_range vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sZmlsZQ%3D%3D 0:0-37:31
+2026-10-17 05:41:44.051 [info] [Debug - 5:41:44 AM] no definitions found for name "BASE_URL" of type 'statement' (11:13)
+2026-10-17 05:41:44.051 [info] [Debug - 5:41:44 AM] no definitions found for name "requests" of type 'statement' (16:15)
+2026-10-17 05:41:44.056 [info] [Debug - 5:41:44 AM] no definitions found for name "get" of type 'statement' (16:24)
+2026-10-17 05:41:44.056 [info] [Debug - 5:41:44 AM] no definitions found for name "params" of type 'statement' (16:33)
+2026-10-17 05:41:44.056 [info] [Debug - 5:41:44 AM] no definitions found for name "status_code" of type 'statement' (19:16)
+2026-10-17 05:41:44.056 [info] [Debug - 5:41:44 AM] no definitions found for name "json" of type 'statement' (21:24)
+2026-10-17 05:41:44.056 [info] [Debug - 5:41:44 AM] no definitions found for name "get" of type 'statement' (24:33)
+2026-10-17 05:41:44.058 [info] [Debug - 5:41:44 AM] no definitions found for name "get" of type 'statement' (27:16)
+2026-10-17 05:41:44.060 [info] [Debug - 5:41:44 AM] no definitions found for name "Usage" of type 'statement' (29:24)
+2026-10-17 05:41:44.061 [info] [Debug - 5:41:44 AM] no definitions found for name "print_usage" of type 'statement' (31:12)
+2026-10-17 05:41:44.061 [info] [Debug - 5:41:44 AM] no definitions found for name "status_code" of type 'statement' (35:32)
+2026-10-17 05:41:44.061 [info] [Debug - 5:41:44 AM] no definitions found for name "text" of type 'statement' (35:56)
+2026-10-17 05:41:44.061 [info] semantic_tokens_range vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sZmlsZQ%3D%3D 0:0-16:19
+2026-10-17 05:41:44.065 [info] [Debug - 5:41:44 AM] no definitions found for name "BaseModel" of type 'statement' (1:12)
+2026-10-17 05:41:44.176 [info] semantic_tokens_range vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W1sZmlsZQ%3D%3D 0:0-0:34
+2026-10-17 05:41:44.195 [info] semantic_tokens_range vscode-notebook-cell:/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sZmlsZQ%3D%3D 0:0-3:30
+2026-10-17 05:41:44.467 [info] [Debug - 5:41:44 AM] no definitions found for name "prompt_tokens" of type 'statement' (13:42)
+2026-10-17 05:41:44.467 [info] [Debug - 5:41:44 AM] no definitions found for name "usage" of type 'statement' (14:36)
+2026-10-17 05:41:44.473 [info] [Debug - 5:41:44 AM] no definitions found for name "completion_tokens" of type 'statement' (14:42)
+2026-10-17 05:41:44.473 [info] [Debug - 5:41:44 AM] no definitions found for name "usage" of type 'statement' (15:36)
+2026-10-17 05:41:44.473 [info] [Debug - 5:41:44 AM] no definitions found for name "total_tokens" of type 'statement' (15:42)
+2026-10-17 05:41:44.483 [info] [Debug - 5:41:44 AM] no definitions found for name "usage" of type 'statement' (16:37)
+2026-10-17 05:41:44.486 [info] [Debug - 5:41:44 AM] no definitions found for name "cost_usd" of type 'statement' (16:43)
+2026-10-17 05:42:52.407 [info] semantic_tokens_full file:///voc/work/W3_package/demo/main.py 
+2026-10-17 05:42:52.631 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 0:0-75:4
+2026-10-17 05:42:52.836 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "15": _pickle.UnpicklingError: unpickling stack underflow
+NoneType: None
+
+2026-10-17 05:42:52.837 [info] [Error - 5:42:52 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 05:42:52.841 [info]   Message: _pickle.UnpicklingError: unpickling stack underflow
+  Code: -32603 
+[object Object]
+2026-10-17 05:42:52.843 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "18": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:42:52.846 [info] [Error - 5:42:52 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:42:52.846 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:42:55.820 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 20:0-133:27
+2026-10-17 05:42:55.827 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "20": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:42:55.827 [info] [Error - 5:42:55 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:42:55.831 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:42:56.615 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 21 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/main.py'), position=92:47, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 486, in hover
+    hover_text = jedi_utils.hover_text(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 681, in hover_text
+    header_plain = "\n".join(get_full_signatures(name))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 626, in get_full_signatures
+    signatures = name.get_signatures()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 581, in get_signatures
+    for s in self._get_signatures()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 570, in _get_signatures
+    return [sig for name in names for sig in name.infer().get_signatures()]
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 570, in <listcomp>
+    return [sig for name in names for sig in name.infer().get_signatures()]
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 758, in tree_name_to_values
+    types = infer_expr_stmt(context, node, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 83, in wrapper
+    return func(context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 377, in infer_expr_stmt
+    return _infer_expr_stmt(context, stmt, seek_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/debug.py", line 81, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 410, in _infer_expr_stmt
+    value_set = context.infer_node(rhs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 224, in infer_node
+    return infer_node(self, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 157, in infer_node
+    return _infer_node_if_inferred(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 170, in _infer_node_if_inferred
+    return _infer_node_cached(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 175, in _infer_node_cached
+    return _infer_node(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/debug.py", line 81, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 71, in wrapper
+    and context.get_value() is inference_state.builtins_module:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 129, in builtins_module
+    builtins_module, = self.import_module((module_name,), sys_path=[])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 112, in import_module
+    return imports.import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 05:42:56.615 [info] [Error - 5:42:56 AM] Request textDocument/hover failed.
+2026-10-17 05:42:56.619 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:42:56.918 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 36:0-149:44
+2026-10-17 05:42:57.064 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "22": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:42:57.064 [info] [Error - 5:42:57 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:42:57.069 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:42:58.534 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 57:0-170:114
+2026-10-17 05:42:58.541 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "23": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:42:58.541 [info] [Error - 5:42:58 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:42:58.546 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:01.575 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 68:0-180:95
+2026-10-17 05:43:01.581 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "29": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:01.582 [info] [Error - 5:43:01 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:01.586 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:02.839 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 91:0-204:33
+2026-10-17 05:43:02.846 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "30": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:02.846 [info] [Error - 5:43:02 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:02.851 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:03.443 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 94:0-206:0
+2026-10-17 05:43:03.450 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "31": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:03.451 [info] [Error - 5:43:03 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:03.455 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:04.587 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 99:0-212:13
+2026-10-17 05:43:04.593 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "34": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:04.593 [info] [Error - 5:43:04 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:04.598 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:06.163 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 110:0-222:0
+2026-10-17 05:43:06.169 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "35": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:06.169 [info] [Error - 5:43:06 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:06.173 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:07.690 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 115:0-227:121
+2026-10-17 05:43:07.698 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "37": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:07.698 [info] [Error - 5:43:07 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:07.702 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:09.644 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 38 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/main.py'), position=169:30, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 372, in help
+    definitions = self.goto(line, column, follow_imports=True)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 300, in goto
+    names = list(name.goto())
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 182, in goto
+    value_set = context.infer_node(to_infer[0])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 224, in infer_node
+    return infer_node(self, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 157, in infer_node
+    return _infer_node_if_inferred(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 170, in _infer_node_if_inferred
+    return _infer_node_cached(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 175, in _infer_node_cached
+    return _infer_node(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/debug.py", line 81, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 83, in wrapper
+    return func(context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 185, in _infer_node
+    return infer_atom(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 305, in infer_atom
+    return context.py__getattribute__(atom, position=position)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 77, in py__getattribute__
+    values = ValueSet.from_sets(name.infer() for name in names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 77, in <genexpr>
+    values = ValueSet.from_sets(name.infer() for name in names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 05:43:09.644 [info] [Error - 5:43:09 AM] Request textDocument/hover failed.
+2026-10-17 05:43:09.648 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:13.370 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 120:0-233:90
+2026-10-17 05:43:13.376 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "40": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:13.379 [info] [Error - 5:43:13 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:13.379 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:16.302 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 126:0-238:13
+2026-10-17 05:43:16.309 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "44": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:16.309 [info] [Error - 5:43:16 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:16.314 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:17.154 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 134:0-246:47
+2026-10-17 05:43:17.161 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "45": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:17.162 [info] [Error - 5:43:17 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:17.166 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:17.959 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 144:0-256:71
+2026-10-17 05:43:17.965 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "46": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:17.966 [info] [Error - 5:43:17 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:17.970 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:43:18.858 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 160:0-272:100
+2026-10-17 05:43:18.865 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "47": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:43:18.865 [info] [Error - 5:43:18 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:43:18.869 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:47:57.923 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 178:0-228:2
+2026-10-17 05:47:57.930 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "49": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:47:57.930 [info] [Error - 5:47:57 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:47:57.930 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:47:58.363 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 160:0-272:100
+2026-10-17 05:47:58.369 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "50": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:47:58.370 [info] [Error - 5:47:58 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:47:58.374 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:48:01.309 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 178:0-227:121
+2026-10-17 05:48:01.316 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "51": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:48:01.316 [info] [Error - 5:48:01 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:48:01.321 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:48:05.886 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 178:0-234:18
+2026-10-17 05:48:05.893 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "52": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:48:05.893 [info] [Error - 5:48:05 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:48:05.897 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:48:07.443 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 194:0-250:39
+2026-10-17 05:48:07.450 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "54": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:48:07.450 [info] [Error - 5:48:07 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:48:07.454 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 05:48:09.749 [info] semantic_tokens_range file:///voc/work/W3_package/demo/main.py 194:0-235:37
+2026-10-17 05:48:09.760 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "56": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 05:48:09.760 [info] [Error - 5:48:09 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 05:48:09.764 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:03.387 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:03.389 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "60": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:03.389 [info] [Error - 6:00:03 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:00:03.389 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:03.917 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-3:30
+2026-10-17 06:00:03.918 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "62": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:03.923 [info] [Error - 6:00:03 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:00:03.923 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:05.430 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:37.263 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:37.265 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "69": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:37.275 [info] [Error - 6:00:37 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:00:37.279 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:37.743 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-16:19
+2026-10-17 06:00:37.745 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "70": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:37.748 [info] [Error - 6:00:37 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:00:37.748 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:38.303 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 71 textDocument/documentHighlight DocumentHighlightParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=5:19, work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 466, in highlight
+    names = jedi_script.get_references(*jedi_lines, scope="file")
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 429, in get_references
+    return _references(**kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 423, in _references
+    names = find_references(self._get_module_context(), tree_name, scope == 'file')
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 122, in find_references
+    found_names = _find_defining_names(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 53, in _find_defining_names
+    found_names = _find_names(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 74, in _find_names
+    found_names = set(name.goto())
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 213, in goto
+    return context.goto(name, position=stmt.start_pos)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 34, in goto
+    names = finder.filter_name(filters, name_or_str)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/finder.py", line 35, in filter_name
+    for filter in filters:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 496, in get_global_filters
+    b = next(base_context.inference_state.builtins_module.get_filters(), None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 129, in builtins_module
+    builtins_module, = self.import_module((module_name,), sys_path=[])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 112, in import_module
+    return imports.import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 06:00:38.303 [info] [Error - 6:00:38 AM] Request textDocument/documentHighlight failed.
+2026-10-17 06:00:38.308 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:38.647 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:38.682 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "74": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:38.682 [info] [Error - 6:00:38 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:00:38.682 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:39.130 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-28:46
+2026-10-17 06:00:39.143 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "75": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:39.143 [info] [Error - 6:00:39 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:00:39.147 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:39.601 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:39.619 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "77": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:39.619 [info] [Error - 6:00:39 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:00:39.627 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:40.101 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:40.115 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "79": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:40.115 [info] [Error - 6:00:40 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:00:40.123 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:40.485 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:40.499 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "81": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:40.499 [info] [Error - 6:00:40 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:00:40.505 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:40.834 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:41.316 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 22:0-50:24
+2026-10-17 06:00:41.319 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "84": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:00:41.321 [info] [Error - 6:00:41 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:00:41.321 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:00:41.917 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:00:45.199 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:08.701 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:08.715 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "90": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:08.716 [info] [Error - 6:01:08 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:08.720 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:10.703 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:10.715 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "92": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:10.716 [info] [Error - 6:01:10 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:10.720 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:11.829 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:11.842 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "94": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:11.842 [info] [Error - 6:01:11 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:11.846 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:13.213 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-41:24
+2026-10-17 06:01:13.230 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "95": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:13.231 [info] [Error - 6:01:13 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:13.235 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:13.851 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:13.863 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "97": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:13.863 [info] [Error - 6:01:13 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:13.868 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:13.926 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:13.928 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "100": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:13.931 [info] [Error - 6:01:13 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:13.931 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:13.931 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:14.411 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-16:19
+2026-10-17 06:01:14.412 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "104": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:14.416 [info] [Error - 6:01:14 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:14.416 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:14.932 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:14.932 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "106": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:14.936 [info] [Error - 6:01:14 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:14.936 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:15.433 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-3:30
+2026-10-17 06:01:15.434 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "108": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:15.438 [info] [Error - 6:01:15 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:15.438 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:17.810 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:17.811 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "111": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:17.816 [info] [Error - 6:01:17 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:17.816 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:18.285 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-16:19
+2026-10-17 06:01:18.286 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "113": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:18.290 [info] [Error - 6:01:18 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:18.290 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:18.370 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:18.383 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "115": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:18.383 [info] [Error - 6:01:18 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:18.391 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:18.870 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:18.883 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "117": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:18.884 [info] [Error - 6:01:18 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:18.889 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:19.244 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:19.259 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "119": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:19.259 [info] [Error - 6:01:19 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:19.267 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:19.541 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:19.558 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "121": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:19.558 [info] [Error - 6:01:19 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:19.566 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:19.860 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:20.353 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:22.000 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:22.002 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:22.006 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:22.144 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:22.976 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:24.271 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:24.285 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "136": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:24.285 [info] [Error - 6:01:24 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:24.289 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:24.752 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-28:106
+2026-10-17 06:01:24.766 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "137": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:24.766 [info] [Error - 6:01:24 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:24.771 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:26.305 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 29:0-50:24
+2026-10-17 06:01:26.309 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "138": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:26.310 [info] [Error - 6:01:26 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:26.310 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:26.793 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 30:0-50:24
+2026-10-17 06:01:26.797 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "139": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:26.798 [info] [Error - 6:01:26 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:26.798 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:28.041 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:28.043 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:28.289 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-50:24
+2026-10-17 06:01:28.302 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "144": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:28.302 [info] [Error - 6:01:28 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:28.306 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:34.860 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 145 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=49:13, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 372, in help
+    definitions = self.goto(line, column, follow_imports=True)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 300, in goto
+    names = list(name.goto())
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 213, in goto
+    return context.goto(name, position=stmt.start_pos)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 34, in goto
+    names = finder.filter_name(filters, name_or_str)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/finder.py", line 35, in filter_name
+    for filter in filters:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 496, in get_global_filters
+    b = next(base_context.inference_state.builtins_module.get_filters(), None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 129, in builtins_module
+    builtins_module, = self.import_module((module_name,), sys_path=[])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 112, in import_module
+    return imports.import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 06:01:34.861 [info] [Error - 6:01:34 AM] Request textDocument/hover failed.
+2026-10-17 06:01:34.883 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:35.701 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:35.714 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "147": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:35.714 [info] [Error - 6:01:35 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:35.723 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:35.947 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-50:24
+2026-10-17 06:01:35.961 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "148": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:35.961 [info] [Error - 6:01:35 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:35.970 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:36.193 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-38:31
+2026-10-17 06:01:36.207 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "149": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:36.207 [info] [Error - 6:01:36 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:36.217 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:38.313 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:38.551 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-50:24
+2026-10-17 06:01:38.564 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "152": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:38.564 [info] [Error - 6:01:38 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:38.574 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:39.050 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:39.104 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:39.522 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X13sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:39.579 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:42.789 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 162 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D'), position=0:19, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 372, in help
+    definitions = self.goto(line, column, follow_imports=True)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 283, in goto
+    return self.infer(line, column, only_stubs=only_stubs, prefer_stubs=prefer_stubs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 249, in infer
+    values = helpers.infer(self._inference_state, context, leaf)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 176, in infer
+    definitions = infer_call_of_leaf(context, leaf)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/helpers.py", line 79, in infer_call_of_leaf
+    return context.infer_node(leaf)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 224, in infer_node
+    return infer_node(self, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 157, in infer_node
+    return _infer_node_if_inferred(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 170, in _infer_node_if_inferred
+    return _infer_node_cached(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 175, in _infer_node_cached
+    return _infer_node(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/debug.py", line 81, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 83, in wrapper
+    return func(context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 185, in _infer_node
+    return infer_atom(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 317, in infer_atom
+    string = state.compiled_subprocess.safe_literal_eval(atom.value)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 06:01:42.789 [info] [Error - 6:01:42 AM] Request textDocument/hover failed.
+2026-10-17 06:01:42.799 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:43.762 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X14sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:47.582 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X12sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:48.433 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X11sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:49.384 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#X10sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:50.022 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:50.035 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "176": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:50.036 [info] [Error - 6:01:50 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:50.045 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:50.486 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-50:24
+2026-10-17 06:01:50.499 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "177": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:50.499 [info] [Error - 6:01:50 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:50.508 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:51.230 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-50:24
+2026-10-17 06:01:51.245 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "178": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:51.245 [info] [Error - 6:01:51 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:51.254 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:51.664 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:51.677 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "180": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:51.677 [info] [Error - 6:01:51 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:51.686 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:51.925 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W6sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-50:24
+2026-10-17 06:01:51.938 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "182": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:51.939 [info] [Error - 6:01:51 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:51.948 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:52.144 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W5sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-38:31
+2026-10-17 06:01:52.156 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "183": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:52.157 [info] [Error - 6:01:52 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:52.166 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:52.366 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:52.383 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "185": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:52.383 [info] [Error - 6:01:52 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:52.392 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:53.218 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:53.230 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "187": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:53.230 [info] [Error - 6:01:53 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:53.240 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:53.673 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W4sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-41:24
+2026-10-17 06:01:53.687 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "188": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:53.687 [info] [Error - 6:01:53 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:53.696 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:54.351 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:54.352 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "190": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:54.362 [info] [Error - 6:01:54 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:54.362 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:54.847 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W3sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-37:31
+2026-10-17 06:01:54.853 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W2sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-16:19
+2026-10-17 06:01:54.857 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "194": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:54.857 [info] [Error - 6:01:54 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:54.857 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:54.865 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "193": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:54.867 [info] [Error - 6:01:54 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:54.867 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:56.932 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W1sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:56.981 [info] semantic_tokens_full vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sdnNjb2RlLXJlbW90ZQ%3D%3D 
+2026-10-17 06:01:56.982 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "198": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:56.991 [info] [Error - 6:01:56 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 06:01:56.991 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 06:01:57.474 [info] semantic_tokens_range vscode-notebook-cell://vocproxy-1-36.us-west-2.vocareum.com/voc/work/W3_package/demo/Week%203-1%20Requests%20to%20FastAPI%20Server.ipynb#W0sdnNjb2RlLXJlbW90ZQ%3D%3D 0:0-3:30
+2026-10-17 06:01:57.474 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "201": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 06:01:57.484 [info] [Error - 6:01:57 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 06:01:57.484 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:14:14.619 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 204 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:14:14.621 [info] [Error - 7:14:14 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:14:14.621 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:14:14.674 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:14:14.677 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "205": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:14:14.687 [info] [Error - 7:14:14 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 07:14:14.697 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:14:14.880 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 206 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:14:14.881 [info] [Error - 7:14:14 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:14:14.891 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:14:15.085 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-59:56
+2026-10-17 07:14:15.088 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "207": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:14:15.095 [info] [Error - 7:14:15 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:14:15.095 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:14:17.421 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 31:0-71:80
+2026-10-17 07:14:17.423 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "208": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:14:17.431 [info] [Error - 7:14:17 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:14:17.431 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:14:17.965 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 20:0-71:80
+2026-10-17 07:14:17.967 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "209": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:14:17.975 [info] [Error - 7:14:17 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:14:17.975 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:20:18.250 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 27:0-71:80
+2026-10-17 07:20:18.253 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "210": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:20:18.253 [info] [Error - 7:20:18 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:20:18.253 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:20:20.929 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 211 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), range=61:62-71:80, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 717, in code_action
+    extract_function_refactoring = jedi_script.extract_function(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 675, in extract_function
+    return extract_function(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 216, in extract_function
+    params, return_variables = list(_find_inputs_and_outputs(module_context, context, nodes))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/refactoring/extract.py", line 332, in _find_inputs_and_outputs
+    name_definitions = context.goto(name, name.start_pos)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 34, in goto
+    names = finder.filter_name(filters, name_or_str)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/finder.py", line 36, in filter_name
+    names = filter.get(string_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/filters.py", line 263, in get
+    return [n for filter in self._filters for n in filter.get(name)]
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/filters.py", line 263, in <listcomp>
+    return [n for filter in self._filters for n in filter.get(name)]
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/filters.py", line 109, in get
+    return self._convert_names(self._filter(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/filters.py", line 145, in _filter
+    return list(self._check_flows(names))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/filters.py", line 156, in _check_flows
+    check = flow_analysis.reachability_check(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/flow_analysis.py", line 85, in reachability_check
+    return _break_check(context, value_scope, first_flow_scope, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/flow_analysis.py", line 110, in _break_check
+    return reachable & _break_check(context, value_scope, flow_scope, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/flow_analysis.py", line 100, in _break_check
+    reachable = _check_if(context, flow_node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/flow_analysis.py", line 120, in _check_if
+    types = context.infer_node(node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 224, in infer_node
+    return infer_node(self, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 157, in infer_node
+    return _infer_node_if_inferred(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 170, in _infer_node_if_inferred
+    return _infer_node_cached(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 175, in _infer_node_cached
+    return _infer_node(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/debug.py", line 81, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 83, in wrapper
+    return func(context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 253, in _infer_node
+    return context.infer_node(element.children[2])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/context.py", line 224, in infer_node
+    return infer_node(self, node)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 157, in infer_node
+    return _infer_node_if_inferred(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 170, in _infer_node_if_inferred
+    return _infer_node_cached(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 175, in _infer_node_cached
+    return _infer_node(context, element)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/debug.py", line 81, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 71, in wrapper
+    and context.get_value() is inference_state.builtins_module:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 129, in builtins_module
+    builtins_module, = self.import_module((module_name,), sys_path=[])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 112, in import_module
+    return imports.import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:20:20.931 [info] [Error - 7:20:20 AM] Request textDocument/codeAction failed.
+2026-10-17 07:20:20.939 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:20:27.624 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 30:0-71:80
+2026-10-17 07:20:27.627 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "213": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:20:27.636 [info] [Error - 7:20:27 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:20:27.636 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:28.318 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:27:28.320 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "215": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:28.320 [info] [Error - 7:27:28 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:27:28.320 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:29.415 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 216 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), position=3:0, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 396, in help
+    name = KeywordName(self._inference_state, leaf.value)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 103, in __init__
+    self.parent_context = inference_state.builtins_module
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 129, in builtins_module
+    builtins_module, = self.import_module((module_name,), sys_path=[])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 112, in import_module
+    return imports.import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:29.415 [info] [Error - 7:27:29 AM] Request textDocument/hover failed.
+2026-10-17 07:27:29.425 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:32.792 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 219 textDocument/hover HoverParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), position=6:0, work_done_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 487, in hover
+    jedi_script.help(*jedi_lines),
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 396, in help
+    name = KeywordName(self._inference_state, leaf.value)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 103, in __init__
+    self.parent_context = inference_state.builtins_module
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 129, in builtins_module
+    builtins_module, = self.import_module((module_name,), sys_path=[])
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/__init__.py", line 112, in import_module
+    return imports.import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:32.792 [info] [Error - 7:27:32 AM] Request textDocument/hover failed.
+2026-10-17 07:27:32.803 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:34.509 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:27:34.511 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "223": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:34.529 [info] [Error - 7:27:34 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:27:34.529 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:34.590 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 224 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:34.590 [info] [Error - 7:27:34 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:34.599 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:34.662 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 225 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:34.662 [info] [Error - 7:27:34 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:34.669 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:34.676 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:27:34.678 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "226": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:34.678 [info] [Error - 7:27:34 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 07:27:34.678 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:35.605 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:27:35.607 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "228": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:35.613 [info] [Error - 7:27:35 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:27:35.613 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:35.714 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 229 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:35.715 [info] [Error - 7:27:35 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:35.722 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:35.723 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 230 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 296, in run
+    return self._send(inference_state_id, function, args, kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:35.723 [info] [Error - 7:27:35 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:35.731 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:35.776 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:27:35.778 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "231": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:35.783 [info] [Error - 7:27:35 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 07:27:35.783 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:36.526 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:27:36.528 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "234": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:36.534 [info] [Error - 7:27:36 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:27:36.534 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:36.596 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 235 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:36.596 [info] [Error - 7:27:36 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:36.604 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:36.605 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 236 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:36.605 [info] [Error - 7:27:36 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:36.612 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:36.702 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:27:36.705 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "237": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:36.713 [info] [Error - 7:27:36 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 07:27:36.718 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:38.491 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 241 textDocument/codeAction CodeActionParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), range=7:0-7:0, context=CodeActionContext(diagnostics=[], only=None, trigger_kind=<CodeActionTriggerKind.Automatic: 2>), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/notebook_utils.py", line 373, in wrapped
+    result = f(notebook_server, notebook_params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 671, in code_action
+    inline_refactoring = jedi_script.inline(*jedi_lines)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 697, in inline
+    names = [d._name for d in self.get_references(line, column, include_builtins=True)]
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/helpers.py", line 487, in wrapper
+    return func(self, line, column, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 429, in get_references
+    return _references(**kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/__init__.py", line 423, in _references
+    names = find_references(self._get_module_context(), tree_name, scope == 'file')
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 122, in find_references
+    found_names = _find_defining_names(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 53, in _find_defining_names
+    found_names = _find_names(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 77, in _find_names
+    return set(_resolve_names(found_names))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/references.py", line 42, in _resolve_names
+    yield from _resolve_names(name.goto(), definition_names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 157, in goto
+    module_names = goto_import(context, name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 75, in goto_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:38.492 [info] [Error - 7:27:38 AM] Request textDocument/codeAction failed.
+2026-10-17 07:27:38.499 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:38.511 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-32:1
+2026-10-17 07:27:38.514 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "242": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:38.514 [info] [Error - 7:27:38 AM] Request textDocument/semanticTokens/range failed.
+2026-10-17 07:27:38.514 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:38.597 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 243 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:38.597 [info] [Error - 7:27:38 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:38.606 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:38.606 [info] ERROR:pygls.protocol.json_rpc:Failed to handle request 244 textDocument/documentSymbol DocumentSymbolParams(text_document=TextDocumentIdentifier(uri='file:///voc/work/W3_package/demo/streamlit-app.py'), work_done_token=None, partial_result_token=None)
+Traceback (most recent call last):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 266, in _handle_request
+    self._execute_request(msg_id, handler, params)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/pygls/protocol/json_rpc.py", line 188, in _execute_request
+    self._send_response(msg_id, handler(params))
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/server.py", line 546, in document_symbol
+    document_symbols = jedi_utils.lsp_document_symbols(names)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 225, in lsp_document_symbols
+    symbol_range = _document_symbol_range(name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi_language_server/jedi_utils.py", line 204, in _document_symbol_range
+    end = name.get_definition_end_position()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 260, in get_definition_end_position
+    if self.type in ("function", "class"):
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/api/classes.py", line 190, in type
+    for value in self._name.infer():
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/names.py", line 281, in infer
+    return tree_name_to_values(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/stdlib.py", line 878, in wrapper
+    return func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/django.py", line 177, in wrapper
+    result = func(inference_state, context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/syntax_tree.py", line 771, in tree_name_to_values
+    types = imports.infer_import(context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/cache.py", line 44, in wrapper
+    rv = function(obj, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 53, in infer_import
+    _prepare_infer_import(module_context, tree_name)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 116, in _prepare_infer_import
+    return from_import_name, tuple(import_path), import_node.level, importer.follow()
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 296, in follow
+    return import_module_by_names(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 376, in import_module_by_names
+    value_set = ValueSet.from_sets([
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 377, in <listcomp>
+    import_module(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/__init__.py", line 21, in wrapper
+    return built_functions[public_name](*args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/plugins/flask.py", line 20, in wrapper
+    return callback(inference_state, import_names, module_context, *args, **kwargs)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 115, in wrapper
+    python_value_set = ValueSet.from_sets(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/base_value.py", line 430, in from_sets
+    for set_ in sets:
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/gradual/typeshed.py", line 116, in <genexpr>
+    func(inference_state, import_names, p, sys_path,)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/imports.py", line 411, in import_module
+    file_io_or_ns, is_pkg = inference_state.compiled_subprocess.get_module_info(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 188, in wrapper
+    result = self._compiled_subprocess.run(
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 293, in run
+    self._send(delete_id, None)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/inference/compiled/subprocess/__init__.py", line 318, in _send
+    is_exception, traceback, result = pickle_load(self._get_process().stdout)
+  File "/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/lib/jedilsp/jedi/_compatibility.py", line 25, in pickle_load
+    return Unpickler(file).load()
+_pickle.UnpicklingError: invalid load key, '='.
+
+2026-10-17 07:27:38.606 [info] [Error - 7:27:38 AM] Request textDocument/documentSymbol failed.
+2026-10-17 07:27:38.614 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]
+2026-10-17 07:27:38.685 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 07:27:38.686 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "245": _pickle.UnpicklingError: invalid load key, '='.
+NoneType: None
+
+2026-10-17 07:27:38.693 [info] [Error - 7:27:38 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 07:27:38.693 [info]   Message: _pickle.UnpicklingError: invalid load key, '='.
+  Code: -32603 
+[object Object]

@@ -1,0 +1,25 @@
+2026-10-17 05:38:33.164 [info] 
+
+
+
+
+2026-10-17 05:38:33.183 [info] Extension host agent started.
+2026-10-17 05:38:33.195 [info] Started initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-10-17 05:38:33.210 [info] Completed initializing default profile extensions in extensions installation folder. file:///voc/work/.local/share/code-server/extensions
+2026-10-17 05:38:41.268 [info] [172.16.15.1][f5ba2631][ManagementConnection] New connection established.
+2026-10-17 05:38:44.503 [info] [172.16.15.1][47158666][ExtensionHostConnection] New connection established.
+2026-10-17 05:38:44.508 [info] [172.16.15.1][47158666][ExtensionHostConnection] <101> Launched Extension Host Process.
+2026-10-17 07:27:51.131 [info] [172.16.15.1][f5ba2631][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 07:27:51.493 [info] [172.16.15.1][47158666][ExtensionHostConnection] <101> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 07:27:55.203 [info] [172.16.15.1][fa9eae21][ManagementConnection] New connection established.
+2026-10-17 07:27:58.462 [info] [172.16.15.1][7a1e5492][ExtensionHostConnection] New connection established.
+2026-10-17 07:27:58.467 [info] [172.16.15.1][7a1e5492][ExtensionHostConnection] <21700> Launched Extension Host Process.
+2026-10-17 07:28:21.487 [info] [172.16.15.1][fa9eae21][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 07:28:21.686 [info] [172.16.15.1][7a1e5492][ExtensionHostConnection] <21700> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 07:28:23.890 [info] [172.16.15.1][8fc61df5][ManagementConnection] New connection established.
+2026-10-17 07:28:27.216 [info] [172.16.15.1][1afc49ff][ExtensionHostConnection] New connection established.
+2026-10-17 07:28:27.220 [info] [172.16.15.1][1afc49ff][ExtensionHostConnection] <21984> Launched Extension Host Process.
+2026-10-17 08:25:07.089 [info] [172.16.15.1][8fc61df5][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-10-17 08:29:40.132 [info] [172.16.15.1][8fc61df5][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2026-10-17 08:29:40.134 [info] [172.16.15.1][8fc61df5][ManagementConnection] The client has reconnected.
+2026-10-17 08:29:41.709 [info] [172.16.15.1][1afc49ff][ExtensionHostConnection] The client has reconnected.

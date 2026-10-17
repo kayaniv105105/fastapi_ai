@@ -1,0 +1,20 @@
+2026-10-17 11:36:31.543 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-app.py 
+2026-10-17 11:36:31.548 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-app.py 0:0-60:51
+2026-10-17 11:36:31.578 [info] [Debug - 11:36:31 AM] no definitions found for name "title" of type 'statement' (10:3)
+2026-10-17 11:36:31.580 [info] [Debug - 11:36:31 AM] no definitions found for name "caption" of type 'statement' (11:3)
+2026-10-17 11:36:31.580 [info] [Debug - 11:36:31 AM] no definitions found for name "session_state" of type 'statement' (17:28)
+2026-10-17 11:36:31.581 [info] [Debug - 11:36:31 AM] no definitions found for name "st.session_state["openai_model"] = "gpt-4o-mini"" of type 'statement' (18:7)
+2026-10-17 11:36:31.581 [info] [Debug - 11:36:31 AM] no definitions found for name "session_state" of type 'statement' (21:24)
+2026-10-17 11:36:31.581 [info] [Debug - 11:36:31 AM] no definitions found for name "session_state" of type 'statement' (22:7)
+2026-10-17 11:36:31.581 [info] [Debug - 11:36:31 AM] no definitions found for name "st.session_state.messages = []" of type 'statement' (22:21)
+2026-10-17 11:36:31.582 [info] [Debug - 11:36:31 AM] no definitions found for name "session_state" of type 'statement' (25:18)
+2026-10-17 11:36:31.582 [info] [Debug - 11:36:31 AM] no definitions found for name "messages" of type 'statement' (25:32)
+2026-10-17 11:36:31.583 [info] [Debug - 11:36:31 AM] no definitions found for name "session_state" of type 'statement' (41:20)
+2026-10-17 11:36:31.583 [info] [Debug - 11:36:31 AM] no definitions found for name "messages" of type 'statement' (41:34)
+2026-10-17 11:36:31.795 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "6": _pickle.UnpicklingError: invalid load key, '"'.
+NoneType: None
+
+2026-10-17 11:36:31.796 [info] [Error - 11:36:31 AM] Request textDocument/semanticTokens/full failed.
+2026-10-17 11:36:31.796 [info]   Message: _pickle.UnpicklingError: invalid load key, '"'.
+  Code: -32603 
+[object Object]
