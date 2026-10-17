@@ -1,1 +1,2 @@
 2026-10-17 11:36:30.741 [info] Log level: Info
+2026-10-17 11:38:45.398 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_getCommitAuthor] Failed to get commit author for kayaniv105105/work/4de534703229bfd6912bd7b1ed1340bf45417e8e: TypeError: Cannot read properties of null (reading 'author')
