@@ -9,3 +9,22 @@ Temp Storage folder ~/.local/share/code-server/User/globalStorage/ms-toolsai.jup
 Workspace folder /voc/work
 11:36:28.941 [info] Telemetry level is off
 11:36:28.941 [info] Experiments are disabled, only manually opted experiments are active.
+11:44:48.053 [info] Starting Kernel (Python Path: /usr/bin/python, Unknown, 3.10.14) for '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb' (disableUI=false)
+11:44:48.710 [warn] Failed to get activated env vars for /usr/bin/python in 659ms
+11:44:48.717 [info] Process Execution: /usr/bin/python -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+11:44:48.718 [warn] Failed to get activated env vars for /usr/bin/python in 654ms
+11:44:48.744 [info] Process Execution: /usr/bin/python -m pip list
+11:44:48.747 [info] Process Execution: /usr/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:44:48.749 [info] Process Execution: /usr/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v34322752190cc83ece2ed5e7644ed9c9e0e73c0ed.json
+    > cwd: ~/W3_package/demo
+11:44:49.478 [info] Kernel successfully started
+11:44:49.486 [info] Process Execution: /usr/bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/pythonFiles/printJupyterDataDir.py
+11:44:50.433 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+11:46:28.076 [info] Dispose Kernel '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb' associated with '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb'
+11:46:28.105 [warn] Failed to delete connection file file://~/.local/share/jupyter/runtime/kernel-v34322752190cc83ece2ed5e7644ed9c9e0e73c0ed.json for pid 2295 [Canceled (FileSystemError): Canceled
+	at ms.e (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:18860)
+	at Object.stat (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:16011)
+	at async ru.delete (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:236:16320)
+	at async /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:308:469] {
+  code: 'Unknown'
+}

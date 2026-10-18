@@ -1,0 +1,44 @@
+2026-10-17 11:46:57.952 [info] [main] Log level: Info
+2026-10-17 11:46:57.952 [info] [main] Validating found git in: "git"
+2026-10-17 11:46:57.952 [info] [main] Using git "2.25.1" from "git"
+2026-10-17 11:46:57.952 [info] [Model][doInitialScan] Initial repository scan started
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [13ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [15ms]
+2026-10-17 11:46:57.952 [info] [Model][openRepository] Opened repository (path): /voc/work
+2026-10-17 11:46:57.952 [info] [Model][openRepository] Opened repository (real path): /voc/work
+2026-10-17 11:46:57.952 [info] [Model][openRepository] Opened repository (kind): repository
+2026-10-17 11:46:57.952 [info] > git config --get commit.template [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [14ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [42ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [12ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [29ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [11ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [12ms]
+2026-10-17 11:46:57.952 [info] > git rev-parse --show-toplevel [12ms]
+2026-10-17 11:46:57.952 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-10-17 11:46:57.952 [info] > git status -z -uall [697ms]
+2026-10-17 11:46:57.952 [info] > git config --get commit.template [15ms]
+2026-10-17 11:46:57.952 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [32ms]
+2026-10-17 11:46:57.958 [info] > git config --get --local branch.master.vscode-merge-base [13ms]
+2026-10-17 11:46:57.958 [warning] [Git][config] git config failed: Failed to execute git
+2026-10-17 11:46:57.960 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [32ms]
+2026-10-17 11:46:57.994 [info] > git reflog master --grep-reflog=branch: Created from *. [34ms]
+2026-10-17 11:46:57.997 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [31ms]
+2026-10-17 11:46:58.016 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [19ms]
+2026-10-17 11:46:58.016 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-10-17 11:46:58.016 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-10-17 11:46:58.047 [info] > git merge-base refs/heads/master refs/remotes/origin/master [28ms]
+2026-10-17 11:46:58.080 [info] > git diff --name-status -z --diff-filter=ADMR f90eb3e29f4010d358041ab8f20e86654b0b6024...refs/remotes/origin/master [31ms]
+2026-10-17 11:46:58.254 [info] > git status -z -uall [290ms]
+2026-10-17 11:46:58.460 [info] > git check-ignore -v -z --stdin [23ms]
+2026-10-17 11:46:58.696 [info] > git ls-files --stage -- W3_package/demo/streamlit-app.py [25ms]
+2026-10-17 11:46:58.704 [info] > git show --textconv :W3_package/demo/streamlit-app.py [35ms]
+2026-10-17 11:46:58.721 [info] > git cat-file -s 5afffc8a623ee9ea9de7017c05c94a431c10a52b [23ms]
+2026-10-17 11:46:59.341 [info] > git blame --root --incremental f90eb3e29f4010d358041ab8f20e86654b0b6024 -- W3_package/demo/streamlit-app.py [70ms]

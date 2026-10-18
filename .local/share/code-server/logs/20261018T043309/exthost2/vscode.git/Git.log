@@ -1,0 +1,39 @@
+2026-10-18 04:40:49.161 [info] [main] Log level: Info
+2026-10-18 04:40:49.161 [info] [main] Validating found git in: "git"
+2026-10-18 04:40:49.161 [info] [main] Using git "2.25.1" from "git"
+2026-10-18 04:40:49.161 [info] [Model][doInitialScan] Initial repository scan started
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [5ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [6ms]
+2026-10-18 04:40:49.161 [info] [Model][openRepository] Opened repository (path): /voc/work
+2026-10-18 04:40:49.161 [info] [Model][openRepository] Opened repository (real path): /voc/work
+2026-10-18 04:40:49.161 [info] [Model][openRepository] Opened repository (kind): repository
+2026-10-18 04:40:49.161 [info] > git config --get commit.template [5ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [6ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [4ms]
+2026-10-18 04:40:49.161 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/fastapi_ai_streamlit refs/remotes/fastapi_ai_streamlit [13ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [8ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [6ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [5ms]
+2026-10-18 04:40:49.161 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [17ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [6ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [6ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [6ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [5ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [5ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [6ms]
+2026-10-18 04:40:49.161 [info] > git rev-parse --show-toplevel [5ms]
+2026-10-18 04:40:49.161 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-10-18 04:40:49.165 [info] > git status -z -uall [119ms]
+2026-10-18 04:40:49.165 [info] > git config --get commit.template [9ms]
+2026-10-18 04:40:49.165 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/fastapi_ai_streamlit refs/remotes/fastapi_ai_streamlit [13ms]
+2026-10-18 04:40:49.165 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/fastapi_ai_streamlit refs/remotes/fastapi_ai_streamlit [21ms]
+2026-10-18 04:40:49.165 [info] > git config --get --local branch.fastapi_ai_streamlit.vscode-merge-base [19ms]
+2026-10-18 04:40:49.165 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/master refs/remotes/origin/master [15ms]
+2026-10-18 04:40:49.165 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [19ms]
+2026-10-18 04:40:49.803 [info] > git status -z -uall [693ms]
+2026-10-18 04:40:49.818 [info] > git check-ignore -v -z --stdin [16ms]
+2026-10-18 04:40:50.332 [info] > git check-ignore -v -z --stdin [9ms]
+2026-10-18 04:40:50.462 [info] > git ls-files --stage -- W3_package/demo/streamlit-fastapi.py [8ms]
+2026-10-18 04:40:50.470 [info] > git show --textconv :W3_package/demo/streamlit-fastapi.py [18ms]
+2026-10-18 04:40:50.476 [info] > git cat-file -s b105854bd860c10a191bdfe33d6e2899b41a24f5 [11ms]
+2026-10-18 04:40:51.234 [info] > git blame --root --incremental f90eb3e29f4010d358041ab8f20e86654b0b6024 -- W3_package/demo/streamlit-fastapi.py [22ms]

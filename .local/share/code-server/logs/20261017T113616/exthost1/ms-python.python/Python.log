@@ -7,3 +7,32 @@
 2026-10-17 11:36:29.760 [info] > pyenv which python
 2026-10-17 11:36:29.760 [info] cwd: .
 2026-10-17 11:36:30.718 [info] Starting Jedi language server for work.
+2026-10-17 11:41:51.295 [info] Starting Environment refresh
+2026-10-17 11:41:51.295 [info] Searching for interpreters in posix paths locator
+2026-10-17 11:41:51.297 [info] Searching for pyenv environments
+2026-10-17 11:41:51.297 [info] Searching for conda environments
+2026-10-17 11:41:51.297 [info] Searching for global virtual environments
+2026-10-17 11:41:51.297 [info] Searching for custom virtual environments
+2026-10-17 11:41:51.312 [info] > hatch env show --json
+2026-10-17 11:41:51.312 [info] cwd: .
+2026-10-17 11:41:51.315 [info] pyenv is not installed
+2026-10-17 11:41:51.315 [info] Finished searching for pyenv environments: 19 milliseconds
+2026-10-17 11:41:51.315 [info] Finished searching for custom virtual envs: 19 milliseconds
+2026-10-17 11:41:51.316 [info] Finished searching for global virtual envs: 20 milliseconds
+2026-10-17 11:41:51.320 [info] Found: /bin/python --> /bin/python3.10
+2026-10-17 11:41:51.320 [info] Found: /bin/python3 --> /bin/python3.10
+2026-10-17 11:41:51.320 [info] Found: /bin/python3.10 --> /bin/python3.10
+2026-10-17 11:41:51.320 [info] Found: /bin/python3.8 --> /bin/python3.8
+2026-10-17 11:41:51.329 [info] > /bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:41:51.332 [info] Found: /usr/bin/python --> /usr/bin/python3.10
+2026-10-17 11:41:51.332 [info] Found: /usr/bin/python3 --> /usr/bin/python3.10
+2026-10-17 11:41:51.332 [info] Found: /usr/bin/python3.10 --> /usr/bin/python3.10
+2026-10-17 11:41:51.332 [info] Found: /usr/bin/python3.8 --> /usr/bin/python3.8
+2026-10-17 11:41:51.345 [info] > /bin/python3.8 -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:41:51.349 [info] Finished searching for interpreters in posix paths locator: 54 milliseconds
+2026-10-17 11:41:51.360 [info] > /usr/bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:41:51.375 [info] > /usr/bin/python3.8 -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:41:51.414 [info] Environments refresh paths discovered (event): 119 milliseconds
+2026-10-17 11:41:51.415 [info] Environments refresh finished (event): 119 milliseconds
+2026-10-17 11:41:51.415 [info] Environments refresh paths discovered: 120 milliseconds
+2026-10-17 11:41:51.420 [info] Environment refresh took 126 milliseconds

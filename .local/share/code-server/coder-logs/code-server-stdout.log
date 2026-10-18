@@ -46,3 +46,78 @@
 [11:36:22] [172.16.8.129][2b06f3d1][ManagementConnection] New connection established.
 [11:36:26] [172.16.8.129][bce0acac][ExtensionHostConnection] New connection established.
 [11:36:26] [172.16.8.129][bce0acac][ExtensionHostConnection] <83> Launched Extension Host Process.
+[11:46:27] [172.16.8.129][2b06f3d1][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[11:46:30] [172.16.8.129][bce0acac][ExtensionHostConnection] <83> Extension Host Process exited with code: 0, signal: null.
+[11:46:31] [172.16.8.129][691dcaa6][ManagementConnection] New connection established.
+[11:46:34] [172.16.8.129][9a655db1][ExtensionHostConnection] New connection established.
+[11:46:34] [172.16.8.129][9a655db1][ExtensionHostConnection] <2949> Launched Extension Host Process.
+[11:46:47] [172.16.8.129][691dcaa6][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[11:46:48] [172.16.8.129][9a655db1][ExtensionHostConnection] <2949> Extension Host Process exited with code: 0, signal: null.
+[11:46:50] [172.16.8.129][99a054c5][ManagementConnection] New connection established.
+[11:46:53] [172.16.8.129][76cd5388][ExtensionHostConnection] New connection established.
+[11:46:53] [172.16.8.129][76cd5388][ExtensionHostConnection] <3186> Launched Extension Host Process.
+[11:47:13] [172.16.8.129][99a054c5][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[11:47:13] [172.16.8.129][76cd5388][ExtensionHostConnection] <3186> Extension Host Process exited with code: 0, signal: null.
+[11:47:15] [172.16.8.129][97f18200][ManagementConnection] New connection established.
+[11:47:18] [172.16.8.129][91c7bc56][ExtensionHostConnection] New connection established.
+[11:47:18] [172.16.8.129][91c7bc56][ExtensionHostConnection] <3435> Launched Extension Host Process.
+[11:48:31] [172.16.8.129][97f18200][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[11:48:31] [172.16.8.129][91c7bc56][ExtensionHostConnection] <3435> Extension Host Process exited with code: 0, signal: null.
+[11:48:35] [172.16.8.129][89435a2a][ManagementConnection] New connection established.
+[11:48:38] [172.16.8.129][f5521915][ExtensionHostConnection] New connection established.
+[11:48:38] [172.16.8.129][f5521915][ExtensionHostConnection] <4073> Launched Extension Host Process.
+[11:50:03] [172.16.8.129][89435a2a][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[11:50:03] [172.16.8.129][f5521915][ExtensionHostConnection] <4073> Extension Host Process exited with code: 0, signal: null.
+[11:50:06] [172.16.8.129][07e9539f][ManagementConnection] New connection established.
+[11:50:10] [172.16.8.129][4173d579][ExtensionHostConnection] New connection established.
+[11:50:10] [172.16.8.129][4173d579][ExtensionHostConnection] <4819> Launched Extension Host Process.
+[2026-10-17T11:58:47.513Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-10-17T11:58:47.514Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-10-17T11:58:47.536Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-10-17T11:58:47.536Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-10-17T11:58:47.536Z] info    - Authentication is disabled
+[2026-10-17T11:58:47.536Z] info    - Not serving HTTPS
+[2026-10-17T11:58:47.536Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[11:58:48] 
+
+
+
+
+[11:58:48] Extension host agent started.
+[11:58:55] [172.16.3.1][fcb6c5bd][ManagementConnection] New connection established.
+[11:58:58] [172.16.3.1][c2c3131c][ExtensionHostConnection] New connection established.
+[11:58:58] [172.16.3.1][c2c3131c][ExtensionHostConnection] <98> Launched Extension Host Process.
+[12:09:46] [172.16.3.1][fcb6c5bd][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+[15:09:18] [172.16.3.1][c2c3131c][ExtensionHostConnection] <98> Extension Host Process exited with code: 0, signal: null.
+[15:09:48] [172.16.3.1][fcb6c5bd][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+[2026-10-18T04:31:20.368Z] info  code-server 4.103.2 54b33a75e0b4593b77f9a217323c4b27a42f4073
+[2026-10-18T04:31:20.369Z] info  Using user-data-dir /voc/work/.local/share/code-server
+[2026-10-18T04:31:20.391Z] info  Using config file /voc/work/.config/code-server/config.yaml
+[2026-10-18T04:31:20.391Z] info  HTTP server listening on http://0.0.0.0:8081/
+[2026-10-18T04:31:20.391Z] info    - Authentication is disabled
+[2026-10-18T04:31:20.391Z] info    - Not serving HTTPS
+[2026-10-18T04:31:20.391Z] info  Session server listening on /voc/work/.local/share/code-server/code-server-ipc.sock
+[04:33:09] 
+
+
+
+
+[04:33:09] Extension host agent started.
+[04:33:14] [172.16.2.129][b46fe123][ManagementConnection] New connection established.
+[04:33:17] [172.16.2.129][7bf20a7a][ExtensionHostConnection] New connection established.
+[04:33:17] [172.16.2.129][7bf20a7a][ExtensionHostConnection] <106> Launched Extension Host Process.
+[04:40:38] [172.16.2.129][b46fe123][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[04:40:38] [172.16.2.129][7bf20a7a][ExtensionHostConnection] <106> Extension Host Process exited with code: 0, signal: null.
+[04:40:42] [172.16.2.129][2fbf61f9][ManagementConnection] New connection established.
+[04:40:45] [172.16.2.129][59c6bbf8][ExtensionHostConnection] New connection established.
+[04:40:45] [172.16.2.129][59c6bbf8][ExtensionHostConnection] <2367> Launched Extension Host Process.
+[04:40:56] [172.16.2.129][2fbf61f9][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[04:40:58] [172.16.2.129][6a369060][ManagementConnection] New connection established.
+[04:40:58] [172.16.2.129][59c6bbf8][ExtensionHostConnection] <2367> Extension Host Process exited with code: 0, signal: null.
+[04:41:01] [172.16.2.129][4fe379da][ExtensionHostConnection] New connection established.
+[04:41:01] [172.16.2.129][4fe379da][ExtensionHostConnection] <2598> Launched Extension Host Process.
+[06:58:55] [172.16.2.129][6a369060][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+[06:58:57] [172.16.2.129][4fe379da][ExtensionHostConnection] <2598> Extension Host Process exited with code: 0, signal: null.
+[06:58:58] [172.16.2.129][48073175][ManagementConnection] New connection established.
+[06:59:01] [172.16.2.129][d865e3d1][ExtensionHostConnection] New connection established.
+[06:59:01] [172.16.2.129][d865e3d1][ExtensionHostConnection] <29984> Launched Extension Host Process.
