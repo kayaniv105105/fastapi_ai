@@ -1,0 +1,487 @@
+ne rrrrrrrrrrrrrrc
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch fastapi_ai_streamlit
+# Changes to be committed:
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-114177cd063d8102d987d3cb00ae5b200e4d39edc08bb9e1a4fd9cc9db2ff7a6.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-2ca159ffec478902f616ee11e0303e579993ea5a9c5a6a932e400507e7768fa1.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-33368a2cbe6e82e43da98623e16c79289a9da17e503c4b6474f5210cec47dac8.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-8d548cf88170463919919b4b37b36bc49fc23fd493b52259a2d194214e1952de.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-bebb40ea75a1c77377724ea1502f5b338dcd13fe1b3dca96793a7e9d99dae1b5.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-c6e1cb8dcb49ed45f86b6750bf49a6cad099451730d0467d0020efaa41df2e57.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-d2607ab0e60f1a1ac4cc36ddbf1d39a3e9ddffb120bc424191f8a594a512093d.pkl
+#	new file:   .cache/jedi/CPython-310-33/4305da1ea25c27fce08bd14001b76fd54fe42a0724bbd5168c76680a56eda5be-ed543246fcc1d85b2003c3d0fbacfb602f40051cbb1ddde85b499a62e93d26ce.pkl
+#	new file:   .cache/pip/http-v2/0/7/5/9/3/07593bb905dded4b84aacb1d96c1e64704669d6bab658dcaeab79c36
+#	new file:   .cache/pip/http-v2/0/7/5/9/3/07593bb905dded4b84aacb1d96c1e64704669d6bab658dcaeab79c36.body
+#	new file:   .cache/pip/http-v2/0/c/2/1/8/0c218d526767991766d9b365a4f3e4449ce3579fd8b0f96a707d5a52
+#	new file:   .cache/pip/http-v2/0/c/2/1/8/0c218d526767991766d9b365a4f3e4449ce3579fd8b0f96a707d5a52.body
+#	new file:   .cache/pip/http-v2/1/6/2/f/0/162f02b59107f7f8725a208a8de4172a22557991b6f4dc5cc182b640
+#	new file:   .cache/pip/http-v2/1/6/2/f/0/162f02b59107f7f8725a208a8de4172a22557991b6f4dc5cc182b640.body
+#	new file:   .cache/pip/http-v2/1/8/4/3/9/1843990886992e88d6f0c35768bd6fa5e0a4572b3de8e42a63f69a96
+#	new file:   .cache/pip/http-v2/1/8/4/3/9/1843990886992e88d6f0c35768bd6fa5e0a4572b3de8e42a63f69a96.body
+#	new file:   .cache/pip/http-v2/3/3/9/7/4/33974f84394d9a943f68359da08431dab4af9f86c33962982ea21b5f
+#	new file:   .cache/pip/http-v2/3/3/9/7/4/33974f84394d9a943f68359da08431dab4af9f86c33962982ea21b5f.body
+#	new file:   .cache/pip/http-v2/5/a/6/a/5/5a6a5de1e57b4a74c0011521d632873c91c1fb1edabad59ae5530362
+#	new file:   .cache/pip/http-v2/5/a/6/a/5/5a6a5de1e57b4a74c0011521d632873c91c1fb1edabad59ae5530362.body
+#	new file:   .cache/pip/http-v2/6/a/3/0/2/6a3023978b67bd95fe48fba14c9d7ad98ffb88b07c1ce288aadc4e58
+#	new file:   .cache/pip/http-v2/6/a/3/0/2/6a3023978b67bd95fe48fba14c9d7ad98ffb88b07c1ce288aadc4e58.body
+#	new file:   .cache/pip/http-v2/a/7/2/c/c/a72cce8e1aca1480f778f44ec8ebe2335486756b4169be34aed313c0
+#	new file:   .cache/pip/http-v2/a/7/2/c/c/a72cce8e1aca1480f778f44ec8ebe2335486756b4169be34aed313c0.body
+#	new file:   .cache/pip/http-v2/b/8/e/6/d/b8e6d5935f9ced55635d32bdf46f328b37f77b0474abe35d0a0dbc83
+#	new file:   .cache/pip/http-v2/b/8/e/6/d/b8e6d5935f9ced55635d32bdf46f328b37f77b0474abe35d0a0dbc83.body
+#	new file:   .cache/pip/http-v2/c/8/4/6/0/c84608549463ae90303a0f39c4b1e01a1717f15e0529931eee51391c
+#	new file:   .cache/pip/http-v2/c/8/4/6/0/c84608549463ae90303a0f39c4b1e01a1717f15e0529931eee51391c.body
+#	new file:   .cache/pip/http-v2/c/e/1/c/e/ce1ce7345f64aee4e82525de864c0349563912c6df03ad75ae887220
+#	new file:   .cache/pip/http-v2/c/e/1/c/e/ce1ce7345f64aee4e82525de864c0349563912c6df03ad75ae887220.body
+#	new file:   .cache/pip/http-v2/f/c/f/7/1/fcf715acfcd09687e7631cfeea30fa6c3adb26fcdd7d62fc3ad12017
+#	new file:   .cache/pip/http-v2/f/c/f/7/1/fcf715acfcd09687e7631cfeea30fa6c3adb26fcdd7d62fc3ad12017.body
+#	deleted:    .claude/ide/12922.lock
+#	new file:   .claude/ide/20827.lock
+#	new file:   .claude/ide/41168.lock
+#	modified:   .ipython/profile_default/history.sqlite
+#	new file:   .local/bin/py.test
+#	new file:   .local/bin/pytest
+#	new file:   .local/lib/python3.10/site-packages/__pycache__/py.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/_argcomplete.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/_version.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/cacheprovider.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/capture.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/compat.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/debugging.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/deprecated.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/doctest.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/faulthandler.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/fixtures.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/freeze_support.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/helpconfig.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/hookspec.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/junitxml.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/legacypath.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/logging.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/main.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/monkeypatch.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/nodes.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/outcomes.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/pastebin.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/pathlib.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/pytester.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/pytester_assertions.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/python.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/python_api.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/raises.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/recwarn.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/reports.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/runner.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/scope.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/setuponly.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/setupplan.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/skipping.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/stash.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/stepwise.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/subtests.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/terminal.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/terminalprogress.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/threadexception.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/timing.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/tmpdir.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/tracemalloc.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/unittest.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/unraisableexception.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/warning_types.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/__pycache__/warnings.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_argcomplete.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_code/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_code/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_code/__pycache__/code.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_code/__pycache__/source.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_code/code.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_code/source.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/__pycache__/pprint.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/__pycache__/saferepr.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/__pycache__/terminalwriter.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/__pycache__/wcwidth.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/pprint.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/saferepr.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/terminalwriter.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_io/wcwidth.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_py/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_py/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_py/__pycache__/error.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_py/__pycache__/path.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_py/error.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_py/path.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/_version.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/_compare_any.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/_compare_mapping.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/_compare_sequence.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/_compare_set.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/_guards.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/_typing.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/compare_text.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/highlight.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/rewrite.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/truncate.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/__pycache__/util.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/_compare_any.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/_compare_mapping.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/_compare_sequence.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/_compare_set.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/_guards.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/_typing.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/compare_text.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/highlight.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/rewrite.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/truncate.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/assertion/util.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/cacheprovider.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/capture.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/compat.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/__pycache__/argparsing.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/__pycache__/exceptions.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/__pycache__/findpaths.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/argparsing.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/exceptions.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/config/findpaths.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/debugging.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/deprecated.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/doctest.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/faulthandler.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/fixtures.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/freeze_support.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/helpconfig.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/hookspec.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/junitxml.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/legacypath.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/logging.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/main.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/mark/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/mark/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/mark/__pycache__/expression.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/mark/__pycache__/structures.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/_pytest/mark/expression.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/mark/structures.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/monkeypatch.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/nodes.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/outcomes.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/pastebin.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/pathlib.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/py.typed
+#	new file:   .local/lib/python3.10/site-packages/_pytest/pytester.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/pytester_assertions.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/python.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/python_api.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/raises.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/recwarn.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/reports.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/runner.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/scope.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/setuponly.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/setupplan.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/skipping.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/stash.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/stepwise.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/subtests.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/terminal.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/terminalprogress.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/threadexception.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/timing.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/tmpdir.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/tracemalloc.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/unittest.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/unraisableexception.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/warning_types.py
+#	new file:   .local/lib/python3.10/site-packages/_pytest/warnings.py
+#	new file:   .local/lib/python3.10/site-packages/iniconfig-2.3.1.dist-info/INSTALLER
+#	new file:   .local/lib/python3.10/site-packages/iniconfig-2.3.1.dist-info/METADATA
+#	new file:   .local/lib/python3.10/site-packages/iniconfig-2.3.1.dist-info/RECORD
+#	new file:   .local/lib/python3.10/site-packages/iniconfig-2.3.1.dist-info/WHEEL
+#	new file:   .local/lib/python3.10/site-packages/iniconfig-2.3.1.dist-info/licenses/LICENSE
+#	new file:   .local/lib/python3.10/site-packages/iniconfig-2.3.1.dist-info/top_level.txt
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/__pycache__/_parse.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/__pycache__/_version.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/__pycache__/exceptions.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/_parse.py
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/_version.py
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/exceptions.py
+#	new file:   .local/lib/python3.10/site-packages/iniconfig/py.typed
+#	new file:   .local/lib/python3.10/site-packages/pluggy-1.7.0.dist-info/INSTALLER
+#	new file:   .local/lib/python3.10/site-packages/pluggy-1.7.0.dist-info/METADATA
+#	new file:   .local/lib/python3.10/site-packages/pluggy-1.7.0.dist-info/RECORD
+#	new file:   .local/lib/python3.10/site-packages/pluggy-1.7.0.dist-info/WHEEL
+#	new file:   .local/lib/python3.10/site-packages/pluggy-1.7.0.dist-info/licenses/LICENSE
+#	new file:   .local/lib/python3.10/site-packages/pluggy-1.7.0.dist-info/top_level.txt
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_caller.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_callers.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_compat.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_config.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_decorators.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_execution.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_hooks.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_impl.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_manager.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_result.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_tracing.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/__pycache__/_warnings.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_caller.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_callers.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_compat.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_config.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_decorators.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_execution.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_hooks.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_impl.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_manager.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_result.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_tracing.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/_warnings.py
+#	new file:   .local/lib/python3.10/site-packages/pluggy/py.typed
+#	new file:   .local/lib/python3.10/site-packages/py.py
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/INSTALLER
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/METADATA
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/RECORD
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/REQUESTED
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/WHEEL
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/entry_points.txt
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/licenses/LICENSE
+#	new file:   .local/lib/python3.10/site-packages/pytest-9.1.1.dist-info/top_level.txt
+#	new file:   .local/lib/python3.10/site-packages/pytest/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/pytest/__main__.py
+#	new file:   .local/lib/python3.10/site-packages/pytest/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pytest/__pycache__/__main__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/pytest/py.typed
+#	new file:   .local/lib/python3.10/site-packages/tomli-2.5.0.dist-info/INSTALLER
+#	new file:   .local/lib/python3.10/site-packages/tomli-2.5.0.dist-info/METADATA
+#	new file:   .local/lib/python3.10/site-packages/tomli-2.5.0.dist-info/RECORD
+#	new file:   .local/lib/python3.10/site-packages/tomli-2.5.0.dist-info/WHEEL
+#	new file:   .local/lib/python3.10/site-packages/tomli-2.5.0.dist-info/licenses/LICENSE
+#	new file:   .local/lib/python3.10/site-packages/tomli/__init__.py
+#	new file:   .local/lib/python3.10/site-packages/tomli/__pycache__/__init__.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/tomli/__pycache__/_parser.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/tomli/__pycache__/_re.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/tomli/__pycache__/_types.cpython-310.pyc
+#	new file:   .local/lib/python3.10/site-packages/tomli/_parser.py
+#	new file:   .local/lib/python3.10/site-packages/tomli/_re.py
+#	new file:   .local/lib/python3.10/site-packages/tomli/_types.py
+#	new file:   .local/lib/python3.10/site-packages/tomli/py.typed
+#	new file:   .local/share/code-server/User/History/-4ecb01ec/JtSu.py
+#	new file:   .local/share/code-server/User/History/-4ecb01ec/YMdG.py
+#	new file:   .local/share/code-server/User/History/-4ecb01ec/entries.json
+#	new file:   .local/share/code-server/User/History/-6aab2e46/Qpn0.ipynb
+#	new file:   .local/share/code-server/User/History/-6aab2e46/Vxi8.ipynb
+#	new file:   .local/share/code-server/User/History/-6aab2e46/bxTb.ipynb
+#	modified:   .local/share/code-server/User/History/-6aab2e46/entries.json
+#	new file:   .local/share/code-server/User/History/-6aab2e46/fD6z.ipynb
+#	new file:   .local/share/code-server/User/History/36f52950/9o57
+#	new file:   .local/share/code-server/User/History/36f52950/entries.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/-a8d4db5/configuration.json
+#	new file:   .local/share/code-server/User/caches/CachedConfigurations/folder/3e22fdac/configuration.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-3599681d/meta.json
+#	new file:   .local/share/code-server/User/workspaceStorage/-3599681d/vscode.lock
+#	new file:   .local/share/code-server/User/workspaceStorage/1ba85b82/meta.json
+#	modified:   .local/share/code-server/User/workspaceStorage/b1e8fc5/vscode.lock
+#	modified:   .local/share/code-server/coder-logs/code-server-stderr.log
+#	modified:   .local/share/code-server/coder-logs/code-server-stdout.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost1/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792236991067.txt
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/ms-python.python/Python.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/output_logging_20261017T113627/1-Jupyter.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/remoteexthost.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/vscode.git/Git.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792237599298.txt
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/output_logging_20261017T114636/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/output_logging_20261017T114636/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/output_logging_20261017T114636/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/output_logging_20261017T114636/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/output_logging_20261017T114636/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost2/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792237618291.txt
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/output_logging_20261017T114655/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/output_logging_20261017T114655/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/output_logging_20261017T114655/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/output_logging_20261017T114655/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/output_logging_20261017T114655/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost3/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792237643198.txt
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/output_logging_20261017T114720/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/output_logging_20261017T114720/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/output_logging_20261017T114720/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/output_logging_20261017T114720/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/output_logging_20261017T114720/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost4/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792237722972.txt
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/output_logging_20261017T114839/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/output_logging_20261017T114839/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/output_logging_20261017T114839/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/output_logging_20261017T114839/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/output_logging_20261017T114839/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost5/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/output_logging_20261017T115011/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/output_logging_20261017T115011/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/output_logging_20261017T115011/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/output_logging_20261017T115011/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/output_logging_20261017T115011/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261017T113616/exthost6/vscode.json-language-features/JSON Language Server.log
+#	modified:   .local/share/code-server/logs/20261017T113616/ptyhost.log
+#	modified:   .local/share/code-server/logs/20261017T113616/remoteagent.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792238342672.txt
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/output_logging_20261017T115900/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/output_logging_20261017T115900/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/output_logging_20261017T115900/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/output_logging_20261017T115900/4-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/output_logging_20261017T115900/5-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261017T115848/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261017T115848/ptyhost.log
+#	new file:   .local/share/code-server/logs/20261017T115848/remoteagent.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792298002083.txt
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/output_logging_20261018T043319/1-Database Client.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/output_logging_20261018T043319/2-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/output_logging_20261018T043319/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/output_logging_20261018T043319/4-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/output_logging_20261018T043319/5-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost1/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792298450114.txt
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/output_logging_20261018T044046/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/output_logging_20261018T044046/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/output_logging_20261018T044046/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/output_logging_20261018T044046/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/output_logging_20261018T044046/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost2/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/ms-dotnettools.vscode-dotnet-runtime/DotNetAcquisition-ms-dotnettools.vscode-dotnet-runtime-1792298466223.txt
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/output_logging_20261018T044102/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/output_logging_20261018T044102/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/output_logging_20261018T044102/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/output_logging_20261018T044102/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/output_logging_20261018T044102/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost3/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/Anthropic.claude-code/Claude Code.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/dbaeumer.vscode-eslint/ESLint.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/ms-python.python/Python Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/ms-python.python/Python.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/output_logging_20261018T065902/1-Jupyter.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/output_logging_20261018T065902/2-Jupyter Server Console.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/output_logging_20261018T065902/3-Tensorboard.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/output_logging_20261018T065902/4-Database Client.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/output_logging_20261018T065902/5-.NET Install Tool.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/remoteExtHostTelemetry.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/remoteexthost.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/vscode.git/Git.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/vscode.github-authentication/GitHub Authentication.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/vscode.github/GitHub.log
+#	new file:   .local/share/code-server/logs/20261018T043309/exthost4/vscode.json-language-features/JSON Language Server.log
+#	new file:   .local/share/code-server/logs/20261018T043309/ptyhost.log
+#	new file:   .local/share/code-server/logs/20261018T043309/remoteagent.log
+#	new file:   .local/share/jupyter/runtime/kernel-v34322752190cc83ece2ed5e7644ed9c9e0e73c0ed.json
+#	new file:   .local/share/jupyter/runtime/kernel-v353a8ffc0001fdba282bae6dd7473e02915a5ed23.json
+#	modified:   W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb
+#	new file:   W3_package/demo/expense/__pycache__/main.cpython-310.pyc
+#	new file:   W3_package/demo/expense/__pycache__/test_main.cpython-310-pytest-9.1.1.pyc
+#	new file:   W3_package/demo/expense/__pycache__/test_math_utils.cpython-310-pytest-9.1.1.pyc
+#	new file:   W3_package/demo/expense/expensetracker/__pycache__/main.cpython-310.pyc
+#	new file:   W3_package/demo/expense/expensetracker/app.py
+#	new file:   W3_package/demo/expense/expensetracker/expenses.db
+#	new file:   W3_package/demo/expense/expensetracker/expenses_log.json
+#	new file:   W3_package/demo/expense/expensetracker/main.py
+#	new file:   W3_package/demo/expense/expensetracker/pages/expenses.py
+#	new file:   W3_package/demo/expense/expensetracker/pages/home.py
+#	new file:   W3_package/demo/expense/main.py
+#	new file:   W3_package/demo/expense/test_main.py
+#	new file:   W3_package/demo/expense/test_math_utils.py
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20261018T043309/exthost4/vscode.git/Git.log
+#

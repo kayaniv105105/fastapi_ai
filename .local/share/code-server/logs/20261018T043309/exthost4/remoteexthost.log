@@ -81,3 +81,22 @@
 2026-10-18 07:31:30.921 [warning] [Decorations] CAPPING events from decorations provider vscode.git 478
 2026-10-18 07:31:36.375 [warning] [Decorations] CAPPING events from decorations provider vscode.git 478
 2026-10-18 07:31:41.837 [warning] [Decorations] CAPPING events from decorations provider vscode.git 478
+2026-10-18 07:34:36.202 [error] [ms-python.python] provider FAILED
+2026-10-18 07:34:36.203 [error] Error: _pickle.UnpicklingError: could not find MARK
+	at ae (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2013311)
+	at oe (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2011271)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2007565)
+	at process.processImmediate (node:internal/timers:485:21)
+2026-10-18 07:34:36.248 [error] [ms-python.python] provider FAILED
+2026-10-18 07:34:36.248 [error] Error: _pickle.UnpicklingError: could not find MARK
+	at ae (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2013311)
+	at oe (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2011271)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2007565)
+	at process.processImmediate (node:internal/timers:485:21)
+2026-10-18 07:34:36.393 [error] [ms-python.python] provider FAILED
+2026-10-18 07:34:36.393 [error] Error: _pickle.UnpicklingError: could not find MARK
+	at ae (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2013311)
+	at oe (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2011271)
+	at Immediate.<anonymous> (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/out/client/extension.js:2:2007565)
+	at process.processImmediate (node:internal/timers:485:21)
+2026-10-18 07:34:37.439 [warning] [Decorations] CAPPING events from decorations provider vscode.git 480
