@@ -1,0 +1,39 @@
+2026-10-17 11:48:41.304 [info] Telemetry level is off
+2026-10-17 11:48:41.304 [info] Experiments are disabled, only manually opted experiments are active.
+2026-10-17 11:48:41.304 [warning] Dir "/voc/work/.pixi/envs" is not watchable (directory does not exist)
+2026-10-17 11:48:41.375 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-17 11:48:41.390 [info] > conda info --json
+2026-10-17 11:48:41.393 [info] Python interpreter path: /bin/python
+2026-10-17 11:48:41.794 [info] > pyenv which python
+2026-10-17 11:48:41.794 [info] cwd: .
+2026-10-17 11:48:43.147 [info] Starting Jedi language server for work.
+2026-10-17 11:49:16.355 [info] Starting Environment refresh
+2026-10-17 11:49:16.357 [info] Searching for interpreters in posix paths locator
+2026-10-17 11:49:16.358 [info] Searching for pyenv environments
+2026-10-17 11:49:16.361 [info] Searching for conda environments
+2026-10-17 11:49:16.361 [info] Searching for global virtual environments
+2026-10-17 11:49:16.361 [info] Searching for custom virtual environments
+2026-10-17 11:49:16.396 [info] > hatch env show --json
+2026-10-17 11:49:16.396 [info] cwd: .
+2026-10-17 11:49:16.400 [info] pyenv is not installed
+2026-10-17 11:49:16.400 [info] Finished searching for pyenv environments: 42 milliseconds
+2026-10-17 11:49:16.401 [info] Finished searching for custom virtual envs: 43 milliseconds
+2026-10-17 11:49:16.414 [info] Finished searching for global virtual envs: 56 milliseconds
+2026-10-17 11:49:16.428 [info] Found: /bin/python --> /bin/python3.10
+2026-10-17 11:49:16.429 [info] Found: /bin/python3 --> /bin/python3.10
+2026-10-17 11:49:16.433 [info] Found: /bin/python3.10 --> /bin/python3.10
+2026-10-17 11:49:16.437 [info] Found: /bin/python3.8 --> /bin/python3.8
+2026-10-17 11:49:16.450 [info] > /bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:49:16.452 [info] Found: /usr/bin/python --> /usr/bin/python3.10
+2026-10-17 11:49:16.455 [info] Found: /usr/bin/python3 --> /usr/bin/python3.10
+2026-10-17 11:49:16.459 [info] Found: /usr/bin/python3.10 --> /usr/bin/python3.10
+2026-10-17 11:49:16.459 [info] Found: /usr/bin/python3.8 --> /usr/bin/python3.8
+2026-10-17 11:49:16.480 [info] > /bin/python3.8 -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:49:16.489 [info] Finished searching for interpreters in posix paths locator: 134 milliseconds
+2026-10-17 11:49:16.489 [info] > /usr/bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:49:16.494 [info] Environments refresh paths discovered (event): 142 milliseconds
+2026-10-17 11:49:16.494 [info] Environments refresh paths discovered: 142 milliseconds
+2026-10-17 11:49:16.506 [info] > /usr/bin/python3.8 -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-17 11:49:16.527 [info] Environments refresh finished (event): 175 milliseconds
+2026-10-17 11:49:16.532 [info] Environment refresh took 181 milliseconds
+2026-10-17 11:49:47.720 [info] Send text to terminal: /bin/python /voc/work/W3_package/demo/streamlit-app.py

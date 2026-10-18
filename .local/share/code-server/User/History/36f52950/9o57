@@ -1,0 +1,16 @@
+New chnages
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch master
+# Your branch is up to date with 'origin/master'.
+#
+# Changes to be committed:
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/remoteexthost.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/vscode.git/Git.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/vscode.github-authentication/GitHub Authentication.log
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/vscode.github/GitHub.log
+#
+# Changes not staged for commit:
+#	modified:   .local/share/code-server/logs/20261017T113616/exthost1/vscode.git/Git.log
+#

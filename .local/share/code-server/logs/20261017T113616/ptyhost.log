@@ -1,0 +1,52 @@
+2026-10-17 11:46:35.611 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 11:46:35.612 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 11:46:41.055 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 11:46:41.055 [info] Persistent process reconnection "2"
+2026-10-17 11:46:41.055 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 11:46:41.059 [info] Persistent process reconnection "3"
+2026-10-17 11:46:41.347 [info] Persistent process "2": Replaying 1009 chars and 1 size events
+2026-10-17 11:46:41.347 [info] Persistent process "3": Replaying 476 chars and 1 size events
+2026-10-17 11:46:54.049 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 11:46:54.049 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 11:46:55.575 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 11:46:55.575 [info] Persistent process reconnection "3"
+2026-10-17 11:46:55.579 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 11:46:55.580 [info] Persistent process reconnection "2"
+2026-10-17 11:46:55.853 [info] Persistent process "3": Replaying 476 chars and 1 size events
+2026-10-17 11:46:55.856 [info] Persistent process "2": Replaying 1009 chars and 1 size events
+2026-10-17 11:47:19.815 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 11:47:19.815 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 11:47:21.539 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 11:47:21.539 [info] Persistent process reconnection "3"
+2026-10-17 11:47:21.539 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 11:47:21.545 [info] Persistent process reconnection "2"
+2026-10-17 11:47:21.787 [info] Persistent process "3": Replaying 481 chars and 1 size events
+2026-10-17 11:47:21.795 [info] Persistent process "2": Replaying 1016 chars and 1 size events
+2026-10-17 11:48:39.524 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 11:48:39.524 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 11:48:39.524 [info] Expanding terminal instance, old id b1e8fc5-7 -> new id undefined
+2026-10-17 11:48:44.771 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 11:48:44.771 [info] Persistent process reconnection "2"
+2026-10-17 11:48:44.771 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 11:48:44.776 [info] Persistent process reconnection "3"
+2026-10-17 11:48:44.827 [warning] Persistent process "7": Process had no disconnect runners but was an orphan
+2026-10-17 11:48:44.827 [info] Persistent process reconnection "7"
+2026-10-17 11:48:45.020 [info] Persistent process "2": Replaying 1016 chars and 1 size events
+2026-10-17 11:48:45.024 [info] Persistent process "3": Replaying 973 chars and 1 size events
+2026-10-17 11:48:45.076 [info] Persistent process "7": Replaying 2923 chars and 1 size events
+2026-10-17 11:50:11.365 [info] Expanding terminal instance, old id b1e8fc5-2 -> new id undefined
+2026-10-17 11:50:11.365 [info] Expanding terminal instance, old id b1e8fc5-3 -> new id undefined
+2026-10-17 11:50:11.365 [info] Expanding terminal instance, old id b1e8fc5-7 -> new id undefined
+2026-10-17 11:50:11.366 [info] Expanding terminal instance, old id b1e8fc5-10 -> new id undefined
+2026-10-17 11:50:16.584 [warning] Persistent process "2": Process had no disconnect runners but was an orphan
+2026-10-17 11:50:16.584 [info] Persistent process reconnection "2"
+2026-10-17 11:50:16.584 [warning] Persistent process "3": Process had no disconnect runners but was an orphan
+2026-10-17 11:50:16.589 [info] Persistent process reconnection "3"
+2026-10-17 11:50:16.719 [warning] Persistent process "7": Process had no disconnect runners but was an orphan
+2026-10-17 11:50:16.719 [info] Persistent process reconnection "7"
+2026-10-17 11:50:16.719 [warning] Persistent process "10": Process had no disconnect runners but was an orphan
+2026-10-17 11:50:16.723 [info] Persistent process reconnection "10"
+2026-10-17 11:50:16.896 [info] Persistent process "2": Replaying 2260 chars and 1 size events
+2026-10-17 11:50:16.897 [info] Persistent process "3": Replaying 973 chars and 1 size events
+2026-10-17 11:50:16.976 [info] Persistent process "7": Replaying 2923 chars and 1 size events
+2026-10-17 11:50:16.984 [info] Persistent process "10": Replaying 2923 chars and 1 size events

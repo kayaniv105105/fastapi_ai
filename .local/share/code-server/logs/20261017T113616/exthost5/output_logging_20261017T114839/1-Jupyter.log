@@ -1,0 +1,67 @@
+code-server (1.103.2, vocproxy-1-36.us-west-2.vocareum.com, server-distro)
+Jupyter Extension Version: 2025.7.0.
+Python Extension Version: 2025.12.0.
+Python Environment Extension not installed.
+Pylance Extension not installed.
+Platform: linux (x64).
+Home = /voc/work
+Temp Storage folder ~/.local/share/code-server/User/globalStorage/ms-toolsai.jupyter/version-2025.7.0
+Workspace folder /voc/work
+11:48:40.906 [info] Telemetry level is off
+11:48:40.906 [info] Experiments are disabled, only manually opted experiments are active.
+11:49:16.410 [info] Starting Kernel (Python Path: /usr/bin/python, Unknown, 3.10.14) for '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb' (disableUI=true)
+11:49:16.973 [warn] Failed to get activated env vars for /usr/bin/python in 565ms
+11:49:16.979 [info] Process Execution: /usr/bin/python -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+11:49:16.986 [warn] Failed to get activated env vars for /usr/bin/python in 561ms
+11:49:17.002 [info] Process Execution: /usr/bin/python -m pip list
+11:49:17.004 [info] Process Execution: /usr/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+11:49:17.008 [info] Process Execution: /usr/bin/python -m ipykernel_launcher --f=~/.local/share/jupyter/runtime/kernel-v353a8ffc0001fdba282bae6dd7473e02915a5ed23.json
+    > cwd: ~/W3_package/demo
+11:49:17.829 [info] Kernel successfully started
+11:49:18.687 [warn] Failed to get activated env vars for /usr/bin/python in 855ms
+11:49:18.691 [info] Process Execution: /usr/bin/python /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/pythonFiles/printJupyterDataDir.py
+11:49:19.101 [error] Widget Error: Failed to access CDN https://unpkg.com/ after 0 attempt(s), TypeError: Failed to fetch
+11:49:21.589 [warn] Cell completed with errors [vu [Error]: name 'test_get_streaming' is not defined
+	at n.execute (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'test_get_streaming' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[1], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[43mtest_get_streaming\x1B[49m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mWrite a limerick for me\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'test_get_streaming' is not defined"
+  ]
+}
+11:49:22.347 [warn] Cell completed with errors [vu [Error]: name 'test_post_standard' is not defined
+	at n.execute (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'test_post_standard' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[2], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[43mtest_post_standard\x1B[49m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mWhat is AI\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'test_post_standard' is not defined"
+  ]
+}
+11:49:22.998 [warn] Cell completed with errors [vu [Error]: name 'test_post_streaming' is not defined
+	at n.execute (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:302:4958)] {
+  ename: 'NameError',
+  evalue: "name 'test_post_streaming' is not defined",
+  traceback: [
+    '\x1B[0;31m---------------------------------------------------------------------------\x1B[0m',
+    '\x1B[0;31mNameError\x1B[0m                                 Traceback (most recent call last)',
+    'Cell \x1B[0;32mIn[3], line 1\x1B[0m\n' +
+      '\x1B[0;32m----> 1\x1B[0m \x1B[43mtest_post_streaming\x1B[49m(\x1B[38;5;124m"\x1B[39m\x1B[38;5;124mWhat is RAG?\x1B[39m\x1B[38;5;124m"\x1B[39m)\n',
+    "\x1B[0;31mNameError\x1B[0m: name 'test_post_streaming' is not defined"
+  ]
+}
+11:50:03.695 [info] Dispose Kernel '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb' associated with '~/W3_package/demo/Week 3-1 Requests to FastAPI Server.ipynb'
+11:50:03.728 [warn] Failed to delete connection file file://~/.local/share/jupyter/runtime/kernel-v353a8ffc0001fdba282bae6dd7473e02915a5ed23.json for pid 4451 [Canceled (FileSystemError): Canceled
+	at ms.e (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:18860)
+	at Object.stat (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:16011)
+	at async ru.delete (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:236:16320)
+	at async /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-toolsai.jupyter-2025.7.0/dist/extension.node.js:308:469] {
+  code: 'Unknown'
+}

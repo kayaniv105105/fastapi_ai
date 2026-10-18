@@ -7,3 +7,28 @@
 2026-10-17 11:36:22.647 [info] [172.16.8.129][2b06f3d1][ManagementConnection] New connection established.
 2026-10-17 11:36:26.242 [info] [172.16.8.129][bce0acac][ExtensionHostConnection] New connection established.
 2026-10-17 11:36:26.278 [info] [172.16.8.129][bce0acac][ExtensionHostConnection] <83> Launched Extension Host Process.
+2026-10-17 11:46:27.959 [info] [172.16.8.129][2b06f3d1][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 11:46:30.113 [info] [172.16.8.129][bce0acac][ExtensionHostConnection] <83> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 11:46:31.519 [info] [172.16.8.129][691dcaa6][ManagementConnection] New connection established.
+2026-10-17 11:46:34.565 [info] [172.16.8.129][9a655db1][ExtensionHostConnection] New connection established.
+2026-10-17 11:46:34.568 [info] [172.16.8.129][9a655db1][ExtensionHostConnection] <2949> Launched Extension Host Process.
+2026-10-17 11:46:47.866 [info] [172.16.8.129][691dcaa6][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 11:46:48.032 [info] [172.16.8.129][9a655db1][ExtensionHostConnection] <2949> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 11:46:50.219 [info] [172.16.8.129][99a054c5][ManagementConnection] New connection established.
+2026-10-17 11:46:53.823 [info] [172.16.8.129][76cd5388][ExtensionHostConnection] New connection established.
+2026-10-17 11:46:53.826 [info] [172.16.8.129][76cd5388][ExtensionHostConnection] <3186> Launched Extension Host Process.
+2026-10-17 11:47:13.480 [info] [172.16.8.129][99a054c5][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 11:47:13.634 [info] [172.16.8.129][76cd5388][ExtensionHostConnection] <3186> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 11:47:15.783 [info] [172.16.8.129][97f18200][ManagementConnection] New connection established.
+2026-10-17 11:47:18.915 [info] [172.16.8.129][91c7bc56][ExtensionHostConnection] New connection established.
+2026-10-17 11:47:18.918 [info] [172.16.8.129][91c7bc56][ExtensionHostConnection] <3435> Launched Extension Host Process.
+2026-10-17 11:48:31.799 [info] [172.16.8.129][97f18200][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 11:48:31.973 [info] [172.16.8.129][91c7bc56][ExtensionHostConnection] <3435> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 11:48:35.318 [info] [172.16.8.129][89435a2a][ManagementConnection] New connection established.
+2026-10-17 11:48:38.472 [info] [172.16.8.129][f5521915][ExtensionHostConnection] New connection established.
+2026-10-17 11:48:38.475 [info] [172.16.8.129][f5521915][ExtensionHostConnection] <4073> Launched Extension Host Process.
+2026-10-17 11:50:03.491 [info] [172.16.8.129][89435a2a][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-17 11:50:03.778 [info] [172.16.8.129][f5521915][ExtensionHostConnection] <4073> Extension Host Process exited with code: 0, signal: null.
+2026-10-17 11:50:06.890 [info] [172.16.8.129][07e9539f][ManagementConnection] New connection established.
+2026-10-17 11:50:10.248 [info] [172.16.8.129][4173d579][ExtensionHostConnection] New connection established.
+2026-10-17 11:50:10.253 [info] [172.16.8.129][4173d579][ExtensionHostConnection] <4819> Launched Extension Host Process.

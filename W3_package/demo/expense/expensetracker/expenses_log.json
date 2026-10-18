@@ -1,0 +1,106 @@
+[
+    {
+        "asctime": "2026-10-18 06:56:01,463",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Database initialized and table created."
+    },
+    {
+        "asctime": "2026-10-18 07:03:28,738",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Successfully validated and saved expense asynchronously",
+        "category": "Travel Expense",
+        "expense_amount": 300.0,
+        "curr": "INR",
+        "tx_date": "2026-10-18",
+        "prompt_tokens": 254,
+        "completion_tokens": 56,
+        "cost_usd": 7.17e-05,
+        "default_model": "gpt-4o-mini"
+    }
+][
+    {
+        "asctime": "2026-10-18 06:56:01,463",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Database initialized and table created."
+    },
+    {
+        "asctime": "2026-10-18 07:03:28,738",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Successfully validated and saved expense asynchronously",
+        "category": "Travel Expense",
+        "expense_amount": 300.0,
+        "curr": "INR",
+        "tx_date": "2026-10-18",
+        "prompt_tokens": 254,
+        "completion_tokens": 56,
+        "cost_usd": 7.17e-05,
+        "default_model": "gpt-4o-mini"
+    },
+    {
+        "asctime": "2026-10-18 07:03:40,152",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Successfully validated and saved expense asynchronously",
+        "category": "Food Expense",
+        "expense_amount": 1000.0,
+        "curr": "INR",
+        "tx_date": "2026-10-18",
+        "prompt_tokens": 252,
+        "completion_tokens": 54,
+        "cost_usd": 7.02e-05,
+        "default_model": "gpt-4o-mini"
+    }
+][
+    {
+        "asctime": "2026-10-18 06:56:01,463",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Database initialized and table created."
+    },
+    {
+        "asctime": "2026-10-18 07:03:28,738",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Successfully validated and saved expense asynchronously",
+        "category": "Travel Expense",
+        "expense_amount": 300.0,
+        "curr": "INR",
+        "tx_date": "2026-10-18",
+        "prompt_tokens": 254,
+        "completion_tokens": 56,
+        "cost_usd": 7.17e-05,
+        "default_model": "gpt-4o-mini"
+    },
+    {
+        "asctime": "2026-10-18 07:03:40,152",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Successfully validated and saved expense asynchronously",
+        "category": "Food Expense",
+        "expense_amount": 1000.0,
+        "curr": "INR",
+        "tx_date": "2026-10-18",
+        "prompt_tokens": 252,
+        "completion_tokens": 54,
+        "cost_usd": 7.02e-05,
+        "default_model": "gpt-4o-mini"
+    },
+    {
+        "asctime": "2026-10-18 07:04:05,923",
+        "levelname": "INFO",
+        "name": "expense_app",
+        "message": "Successfully validated and saved expense asynchronously",
+        "category": "Online Shopping",
+        "expense_amount": 10000.0,
+        "curr": "INR",
+        "tx_date": "2026-10-18",
+        "prompt_tokens": 251,
+        "completion_tokens": 55,
+        "cost_usd": 7.06e-05,
+        "default_model": "gpt-4o-mini"
+    }
+]

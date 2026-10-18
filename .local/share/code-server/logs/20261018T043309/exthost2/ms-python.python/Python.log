@@ -1,0 +1,16 @@
+2026-10-18 04:40:48.428 [info] Telemetry level is off
+2026-10-18 04:40:48.428 [info] Experiments are disabled, only manually opted experiments are active.
+2026-10-18 04:40:48.428 [warning] Dir "/voc/work/.pixi/envs" is not watchable (directory does not exist)
+2026-10-18 04:40:48.428 [info] Starting Environment refresh
+2026-10-18 04:40:48.428 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-18 04:40:48.428 [info] > hatch env show --json
+2026-10-18 04:40:48.428 [info] cwd: .
+2026-10-18 04:40:48.428 [info] > conda info --json
+2026-10-18 04:40:48.428 [info] Python interpreter path: /bin/python
+2026-10-18 04:40:48.442 [info] > /bin/python -I /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/get_output_via_markers.py /usr/local/lib/code-server-4.103.2/lib/vscode/extensions/ms-python.python-2025.12.0/python_files/interpreterInfo.py
+2026-10-18 04:40:48.452 [info] Environments refresh paths discovered: 104 milliseconds
+2026-10-18 04:40:48.470 [info] Environments refresh finished (event): 122 milliseconds
+2026-10-18 04:40:48.473 [info] Environment refresh took 125 milliseconds
+2026-10-18 04:40:48.801 [info] > pyenv which python
+2026-10-18 04:40:48.801 [info] cwd: .
+2026-10-18 04:40:49.817 [info] Starting Jedi language server for work.

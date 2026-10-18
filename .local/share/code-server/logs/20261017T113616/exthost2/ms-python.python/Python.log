@@ -1,0 +1,9 @@
+2026-10-17 11:46:37.575 [info] Telemetry level is off
+2026-10-17 11:46:37.575 [info] Experiments are disabled, only manually opted experiments are active.
+2026-10-17 11:46:37.575 [warning] Dir "/voc/work/.pixi/envs" is not watchable (directory does not exist)
+2026-10-17 11:46:37.648 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2026-10-17 11:46:37.655 [info] > conda info --json
+2026-10-17 11:46:37.658 [info] Python interpreter path: /bin/python
+2026-10-17 11:46:38.084 [info] > pyenv which python
+2026-10-17 11:46:38.084 [info] cwd: .
+2026-10-17 11:46:38.999 [info] Starting Jedi language server for work.

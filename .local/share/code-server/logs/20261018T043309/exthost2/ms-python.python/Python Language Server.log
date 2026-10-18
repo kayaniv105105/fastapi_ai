@@ -1,0 +1,9 @@
+2026-10-18 04:40:50.596 [info] semantic_tokens_full file:///voc/work/W3_package/demo/streamlit-fastapi.py 
+2026-10-18 04:40:50.608 [info] semantic_tokens_range file:///voc/work/W3_package/demo/streamlit-fastapi.py 48:0-117:31
+2026-10-18 04:40:50.859 [info] ERROR:pygls.protocol.json_rpc:Exception occurred for message "7": _pickle.UnpicklingError: invalid load key, 'm'.
+NoneType: None
+
+2026-10-18 04:40:50.860 [info] [Error - 4:40:50 AM] Request textDocument/semanticTokens/range failed.
+2026-10-18 04:40:50.860 [info]   Message: _pickle.UnpicklingError: invalid load key, 'm'.
+  Code: -32603 
+[object Object]
